@@ -99,7 +99,7 @@ async function main() {
   // аккаунты и профили
   for (const p of PLAYERS) {
     await auth.createUser({ uid: p.uid, email: p.email, password: DEMO.password, emailVerified: true, displayName: p.name });
-    await db.collection('users').doc(p.uid).set({ username: p.name, email: p.email, points: 0, createdAt: admin.firestore.FieldValue.serverTimestamp() });
+    await db.collection('users').doc(p.uid).set({ username: p.name, email: p.email, points: 0, events: ['ucl2627', 'clasico2627', 'nl2627', 'oldfirm2627'].slice(0, p.uid === 'demo-alex' ? 2 : 4), ...(p.uid === 'demo-alex' ? { inviteBonus: 9, inviteCount: 3 } : {}), createdAt: admin.firestore.FieldValue.serverTimestamp() });
   }
 
   const writes = [];
