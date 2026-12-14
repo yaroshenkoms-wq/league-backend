@@ -1,0 +1,307 @@
+﻿home,away,date,league,round,isStarted,id,isCompleted,homeScore,awayScore,actualScore,actualHomeScore,actualAwayScore
+US Boulogne CO,AS Nancy Lorraine,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,1,true,0,0,0:0,0,0
+Clermont Foot 63,Stade de Reims,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,2,true,0,0,0:0,0,0
+USL Dunkerque,Grenoble Foot 38,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,3,true,4,2,4:2,4,2
+FC Metz,En Avant Guingamp,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,4,true,2,1,2:1,2,1
+Montpellier Hérault SC,Dijon FCO,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,5,true,1,1,1:1,1,1
+FC Nantes,Red Star FC,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,6,true,0,1,0:1,0,1
+Pau FC,FC Annecy,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,7,true,0,1,0:1,0,1
+Rodez Aveyron Football,Stade Lavallois MFC,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,8,true,3,1,3:1,3,1
+FC Sochaux-Montbéliard,AS Saint-Étienne,Sat 08 Aug 2026 20:45,Ligue 2,Round 1,true,9,true,0,3,0:3,0,3
+FC Annecy,Rodez Aveyron Football,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,10,true,2,0,2:0,2,0
+Dijon FCO,Pau FC,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,11,true,0,1,0:1,0,1
+Grenoble Foot 38,FC Metz,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,12,true,0,0,0:0,0,0
+En Avant Guingamp,US Boulogne CO,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,13,true,1,0,1:0,1,0
+Stade Lavallois MFC,FC Nantes,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,14,true,2,1,2:1,2,1
+AS Nancy Lorraine,Montpellier Hérault SC,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,15,true,0,1,0:1,0,1
+Red Star FC,FC Sochaux-Montbéliard,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,16,true,0,0,0:0,0,0
+Stade de Reims,USL Dunkerque,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,17,true,3,3,3:3,3,3
+AS Saint-Étienne,Clermont Foot 63,Fri 14 Aug 2026 20:45,Ligue 2,Round 2,true,18,true,3,1,3:1,3,1
+US Boulogne CO,Red Star FC,Fri 21 Aug 2026 20:00,Ligue 2,Round 3,true,19,true,1,1,1:1,1,1
+Clermont Foot 63,Dijon FCO,Fri 21 Aug 2026 20:00,Ligue 2,Round 3,true,20,true,1,1,1:1,1,1
+USL Dunkerque,Montpellier Hérault SC,Fri 21 Aug 2026 20:00,Ligue 2,Round 3,true,21,true,0,1,0:1,0,1
+Pau FC,AS Nancy Lorraine,Fri 21 Aug 2026 20:00,Ligue 2,Round 3,true,22,true,0,1,0:1,0,1
+FC Sochaux-Montbéliard,En Avant Guingamp,Fri 21 Aug 2026 20:00,Ligue 2,Round 3,true,23,true,1,0,1:0,1,0
+FC Metz,Stade Lavallois MFC,Sat 22 Aug 2026 14:00,Ligue 2,Round 3,true,24,true,1,1,1:1,1,1
+FC Nantes,Rodez Aveyron Football,Sat 22 Aug 2026 14:00,Ligue 2,Round 3,true,25,true,2,5,2:5,2,5
+AS Saint-Étienne,Grenoble Foot 38,Sat 22 Aug 2026 20:00,Ligue 2,Round 3,true,26,true,4,0,4:0,4,0
+Stade de Reims,FC Annecy,Mon 24 Aug 2026 20:45,Ligue 2,Round 3,true,27,true,3,1,3:1,3,1
+Clermont Foot 63,FC Sochaux-Montbéliard,Fri 28 Aug 2026 20:00,Ligue 2,Round 4,true,28,true,0,0,0:0,0,0
+Stade Lavallois MFC,Grenoble Foot 38,Fri 28 Aug 2026 20:00,Ligue 2,Round 4,true,29,true,0,3,0:3,0,3
+Montpellier Hérault SC,US Boulogne CO,Fri 28 Aug 2026 20:00,Ligue 2,Round 4,true,30,true,0,0,0:0,0,0
+AS Nancy Lorraine,USL Dunkerque,Fri 28 Aug 2026 20:00,Ligue 2,Round 4,true,31,true,2,0,2:0,2,0
+Rodez Aveyron Football,Pau FC,Fri 28 Aug 2026 20:00,Ligue 2,Round 4,true,32,true,2,2,2:2,2,2
+FC Annecy,FC Metz,Sat 29 Aug 2026 14:00,Ligue 2,Round 4,true,33,true,1,1,1:1,1,1
+Red Star FC,Stade de Reims,Sat 29 Aug 2026 14:00,Ligue 2,Round 4,true,34,true,1,4,1:4,1,4
+En Avant Guingamp,FC Nantes,Sat 29 Aug 2026 20:00,Ligue 2,Round 4,true,35,true,3,3,3:3,3,3
+Dijon FCO,AS Saint-Étienne,Mon 31 Aug 2026 20:45,Ligue 2,Round 4,true,36,true,2,3,2:3,2,3
+US Boulogne CO,Dijon FCO,Fri 04 Sep 2026 20:00,Ligue 2,Round 5,true,37,true,1,1,1:1,1,1
+USL Dunkerque,Clermont Foot 63,Fri 04 Sep 2026 20:00,Ligue 2,Round 5,true,38,true,1,1,1:1,1,1
+Grenoble Foot 38,FC Annecy,Fri 04 Sep 2026 20:00,Ligue 2,Round 5,true,39,true,1,2,1:2,1,2
+Stade Lavallois MFC,Red Star FC,Fri 04 Sep 2026 20:00,Ligue 2,Round 5,true,40,true,1,2,1:2,1,2
+Pau FC,FC Sochaux-Montbéliard,Fri 04 Sep 2026 20:00,Ligue 2,Round 5,true,41,true,1,1,1:1,1,1
+FC Metz,Rodez Aveyron Football,Sat 05 Sep 2026 14:00,Ligue 2,Round 5,true,42,true,4,1,4:1,4,1
+Stade de Reims,En Avant Guingamp,Sat 05 Sep 2026 14:00,Ligue 2,Round 5,true,43,true,2,2,2:2,2,2
+AS Saint-Étienne,Montpellier Hérault SC,Sat 05 Sep 2026 20:00,Ligue 2,Round 5,true,44,true,3,1,3:1,3,1
+FC Nantes,AS Nancy Lorraine,Mon 07 Sep 2026 20:45,Ligue 2,Round 5,true,45,true,1,0,1:0,1,0
+Clermont Foot 63,US Boulogne CO,Fri 11 Sep 2026 20:00,Ligue 2,Round 6,true,46,true,0,0,0:0,0,0
+Dijon FCO,Stade Lavallois MFC,Fri 11 Sep 2026 20:00,Ligue 2,Round 6,true,47,true,3,2,3:2,3,2
+Montpellier Hérault SC,Pau FC,Fri 11 Sep 2026 20:00,Ligue 2,Round 6,true,48,true,1,0,1:0,1,0
+AS Nancy Lorraine,Stade de Reims,Fri 11 Sep 2026 20:00,Ligue 2,Round 6,true,49,true,1,2,1:2,1,2
+Rodez Aveyron Football,Grenoble Foot 38,Fri 11 Sep 2026 20:00,Ligue 2,Round 6,true,50,true,0,1,0:1,0,1
+En Avant Guingamp,FC Annecy,Sat 12 Sep 2026 14:00,Ligue 2,Round 6,true,51,true,2,1,2:1,2,1
+FC Sochaux-Montbéliard,FC Nantes,Sat 12 Sep 2026 14:00,Ligue 2,Round 6,true,52,true,1,0,1:0,1,0
+USL Dunkerque,AS Saint-Étienne,Sat 12 Sep 2026 20:00,Ligue 2,Round 6,true,53,true,2,1,2:1,2,1
+Red Star FC,FC Metz,Mon 14 Sep 2026 20:45,Ligue 2,Round 6,true,54,true,1,0,1:0,1,0
+FC Annecy,Dijon FCO,Fri 18 Sep 2026 20:00,Ligue 2,Round 7,true,55,true,1,2,1:2,1,2
+Grenoble Foot 38,Clermont Foot 63,Fri 18 Sep 2026 20:00,Ligue 2,Round 7,true,56,true,1,1,1:1,1,1
+Stade Lavallois MFC,FC Sochaux-Montbéliard,Fri 18 Sep 2026 20:00,Ligue 2,Round 7,true,57,true,1,1,1:1,1,1
+Pau FC,USL Dunkerque,Fri 18 Sep 2026 20:00,Ligue 2,Round 7,true,58,true,2,0,2:0,2,0
+Stade de Reims,Montpellier Hérault SC,Fri 18 Sep 2026 20:00,Ligue 2,Round 7,true,59,true,1,1,1:1,1,1
+Rodez Aveyron Football,AS Nancy Lorraine,Fri 18 Sep 2026 20:00,Ligue 2,Round 7,true,60,true,3,4,3:4,3,4
+US Boulogne CO,FC Nantes,Sat 19 Sep 2026 14:00,Ligue 2,Round 7,true,61,true,1,2,1:2,1,2
+En Avant Guingamp,Red Star FC,Sat 19 Sep 2026 14:00,Ligue 2,Round 7,true,62,true,1,3,1:3,1,3
+FC Metz,AS Saint-Étienne,Sat 19 Sep 2026 20:00,Ligue 2,Round 7,true,63,true,2,2,2:2,2,2
+USL Dunkerque,FC Annecy,Fri 09 Oct 2026 20:00,Ligue 2,Round 8,true,64,true,0,1,0:1,0,1
+Montpellier Hérault SC,Grenoble Foot 38,Fri 09 Oct 2026 20:00,Ligue 2,Round 8,true,65,true,2,0,2:0,2,0
+AS Nancy Lorraine,En Avant Guingamp,Fri 09 Oct 2026 20:00,Ligue 2,Round 8,true,66,true,1,0,1:0,1,0
+Pau FC,Stade Lavallois MFC,Fri 09 Oct 2026 20:00,Ligue 2,Round 8,true,67,true,3,2,3:2,3,2
+FC Sochaux-Montbéliard,US Boulogne CO,Fri 09 Oct 2026 20:00,Ligue 2,Round 8,true,68,true,1,1,1:1,1,1
+Clermont Foot 63,Red Star FC,Sat 10 Oct 2026 14:00,Ligue 2,Round 8,true,69,true,2,3,2:3,2,3
+FC Nantes,Stade de Reims,Sat 10 Oct 2026 14:00,Ligue 2,Round 8,true,70,true,0,0,0:0,0,0
+AS Saint-Étienne,Rodez Aveyron Football,Sat 10 Oct 2026 20:00,Ligue 2,Round 8,true,71,true,2,0,2:0,2,0
+Dijon FCO,FC Metz,Mon 12 Oct 2026 20:45,Ligue 2,Round 8,true,72,true,4,2,4:2,4,2
+FC Annecy,AS Nancy Lorraine,Fri 16 Oct 2026 20:00,Ligue 2,Round 9,true,73,true,1,2,1:2,1,2
+Grenoble Foot 38,US Boulogne CO,Fri 16 Oct 2026 20:00,Ligue 2,Round 9,true,74,true,0,2,0:2,0,2
+En Avant Guingamp,Pau FC,Fri 16 Oct 2026 20:00,Ligue 2,Round 9,true,75,true,1,2,1:2,1,2
+Stade Lavallois MFC,Clermont Foot 63,Fri 16 Oct 2026 20:00,Ligue 2,Round 9,true,76,true,3,3,3:3,3,3
+Stade de Reims,Dijon FCO,Fri 16 Oct 2026 20:00,Ligue 2,Round 9,true,77,true,4,2,4:2,4,2
+FC Metz,FC Sochaux-Montbéliard,Sat 17 Oct 2026 14:00,Ligue 2,Round 9,true,78,true,3,2,3:2,3,2
+FC Nantes,USL Dunkerque,Sat 17 Oct 2026 14:00,Ligue 2,Round 9,true,79,true,2,3,2:3,2,3
+Red Star FC,AS Saint-Étienne,Sat 17 Oct 2026 20:00,Ligue 2,Round 9,true,80,true,0,1,0:1,0,1
+Rodez Aveyron Football,Montpellier Hérault SC,Mon 19 Oct 2026 20:45,Ligue 2,Round 9,true,81,true,0,3,0:3,0,3
+Clermont Foot 63,En Avant Guingamp,Fri 23 Oct 2026 20:00,Ligue 2,Round 10,true,82,true,0,2,0:2,0,2
+USL Dunkerque,FC Metz,Fri 23 Oct 2026 20:00,Ligue 2,Round 10,true,83,true,1,1,1:1,1,1
+AS Nancy Lorraine,Stade Lavallois MFC,Fri 23 Oct 2026 20:00,Ligue 2,Round 10,true,84,true,1,0,1:0,1,0
+Pau FC,Grenoble Foot 38,Fri 23 Oct 2026 20:00,Ligue 2,Round 10,true,85,true,2,1,2:1,2,1
+FC Sochaux-Montbéliard,FC Annecy,Fri 23 Oct 2026 20:00,Ligue 2,Round 10,true,86,true,1,3,1:3,1,3
+Dijon FCO,Rodez Aveyron Football,Sat 24 Oct 2026 14:00,Ligue 2,Round 10,true,87,true,1,2,1:2,1,2
+AS Saint-Étienne,FC Nantes,Sat 24 Oct 2026 20:45,Ligue 2,Round 10,true,88,true,1,0,1:0,1,0
+US Boulogne CO,Stade de Reims,Mon 26 Oct 2026 20:45,Ligue 2,Round 10,true,89,true,1,1,1:1,1,1
+Montpellier Hérault SC,Red Star FC,Mon 26 Oct 2026 20:45,Ligue 2,Round 10,true,90,true,2,1,2:1,2,1
+Grenoble Foot 38,Dijon FCO,Fri 30 Oct 2026 20:00,Ligue 2,Round 11,true,91,true,1,3,1:3,1,3
+Stade Lavallois MFC,US Boulogne CO,Fri 30 Oct 2026 20:00,Ligue 2,Round 11,true,92,true,1,0,1:0,1,0
+FC Metz,Pau FC,Fri 30 Oct 2026 20:00,Ligue 2,Round 11,true,93,true,1,3,1:3,1,3
+FC Nantes,Clermont Foot 63,Fri 30 Oct 2026 20:00,Ligue 2,Round 11,true,94,true,1,1,1:1,1,1
+Rodez Aveyron Football,USL Dunkerque,Fri 30 Oct 2026 20:00,Ligue 2,Round 11,true,95,true,1,0,1:0,1,0
+FC Annecy,Montpellier Hérault SC,Sat 31 Oct 2026 14:00,Ligue 2,Round 11,true,96,true,0,3,0:3,0,3
+En Avant Guingamp,AS Saint-Étienne,Sat 31 Oct 2026 20:00,Ligue 2,Round 11,true,97,true,3,0,3:0,3,0
+Red Star FC,AS Nancy Lorraine,Mon 02 Nov 2026 20:45,Ligue 2,Round 11,true,98,true,1,4,1:4,1,4
+Stade de Reims,FC Sochaux-Montbéliard,Mon 02 Nov 2026 20:45,Ligue 2,Round 11,true,99,true,2,0,2:0,2,0
+US Boulogne CO,FC Annecy,Fri 06 Nov 2026 20:00,Ligue 2,Round 12,true,100,true,3,0,3:0,3,0
+Dijon FCO,Red Star FC,Fri 06 Nov 2026 20:00,Ligue 2,Round 12,true,101,true,1,0,1:0,1,0
+USL Dunkerque,En Avant Guingamp,Fri 06 Nov 2026 20:00,Ligue 2,Round 12,true,102,true,3,0,3:0,3,0
+Grenoble Foot 38,Stade de Reims,Fri 06 Nov 2026 20:00,Ligue 2,Round 12,true,103,true,3,2,3:2,3,2
+Montpellier Hérault SC,FC Metz,Fri 06 Nov 2026 20:00,Ligue 2,Round 12,true,104,true,2,3,2:3,2,3
+AS Nancy Lorraine,FC Sochaux-Montbéliard,Fri 06 Nov 2026 20:00,Ligue 2,Round 12,true,105,true,1,0,1:0,1,0
+Clermont Foot 63,Rodez Aveyron Football,Sat 07 Nov 2026 14:00,Ligue 2,Round 12,true,106,true,1,0,1:0,1,0
+Pau FC,FC Nantes,Sat 07 Nov 2026 20:00,Ligue 2,Round 12,true,107,true,0,2,0:2,0,2
+AS Saint-Étienne,Stade Lavallois MFC,Sat 07 Nov 2026 20:00,Ligue 2,Round 12,true,108,true,2,0,2:0,2,0
+FC Annecy,Clermont Foot 63,Fri 20 Nov 2026 20:00,Ligue 2,Round 13,true,109,true,4,2,4:2,4,2
+En Avant Guingamp,Rodez Aveyron Football,Fri 20 Nov 2026 20:00,Ligue 2,Round 13,true,110,true,1,3,1:3,1,3
+FC Metz,US Boulogne CO,Fri 20 Nov 2026 20:00,Ligue 2,Round 13,true,111,true,2,1,2:1,2,1
+AS Nancy Lorraine,Dijon FCO,Fri 20 Nov 2026 20:00,Ligue 2,Round 13,true,112,true,1,0,1:0,1,0
+Red Star FC,Pau FC,Fri 20 Nov 2026 20:00,Ligue 2,Round 13,true,113,true,2,1,2:1,2,1
+Stade Lavallois MFC,Montpellier Hérault SC,Sat 21 Nov 2026 14:00,Ligue 2,Round 13,true,114,true,1,0,1:0,1,0
+Stade de Reims,AS Saint-Étienne,Sat 21 Nov 2026 20:00,Ligue 2,Round 13,true,115,true,0,1,0:1,0,1
+FC Nantes,Grenoble Foot 38,Mon 23 Nov 2026 20:45,Ligue 2,Round 13,true,116,true,1,0,1:0,1,0
+FC Sochaux-Montbéliard,USL Dunkerque,Mon 23 Nov 2026 20:45,Ligue 2,Round 13,true,117,true,2,3,2:3,2,3
+FC Annecy,Stade Lavallois MFC,Fri 04 Dec 2026 20:00,Ligue 2,Round 14,true,118,true,3,3,3:3,3,3
+US Boulogne CO,Pau FC,Fri 04 Dec 2026 20:00,Ligue 2,Round 14,true,119,true,4,3,4:3,4,3
+Clermont Foot 63,FC Metz,Fri 04 Dec 2026 20:00,Ligue 2,Round 14,true,120,true,0,3,0:3,0,3
+Dijon FCO,FC Sochaux-Montbéliard,Fri 04 Dec 2026 20:00,Ligue 2,Round 14,true,121,true,0,0,0:0,0,0
+Grenoble Foot 38,En Avant Guingamp,Fri 04 Dec 2026 20:00,Ligue 2,Round 14,true,122,true,1,2,1:2,1,2
+Montpellier Hérault SC,FC Nantes,Fri 04 Dec 2026 20:00,Ligue 2,Round 14,true,123,true,1,1,1:1,1,1
+USL Dunkerque,Red Star FC,Sat 05 Dec 2026 14:00,Ligue 2,Round 14,true,124,true,3,2,3:2,3,2
+AS Saint-Étienne,AS Nancy Lorraine,Sat 05 Dec 2026 20:45,Ligue 2,Round 14,true,125,true,0,0,0:0,0,0
+Rodez Aveyron Football,Stade de Reims,Mon 07 Dec 2026 20:45,Ligue 2,Round 14,true,126,true,0,1,0:1,0,1
+US Boulogne CO,Rodez Aveyron Football,Fri 11 Dec 2026 20:00,Ligue 2,Round 15,true,127,true,3,2,3:2,3,2
+En Avant Guingamp,Dijon FCO,Fri 11 Dec 2026 20:00,Ligue 2,Round 15,true,128,true,0,1,0:1,0,1
+Stade Lavallois MFC,USL Dunkerque,Fri 11 Dec 2026 20:00,Ligue 2,Round 15,true,129,true,2,4,2:4,2,4
+AS Nancy Lorraine,Clermont Foot 63,Fri 11 Dec 2026 20:00,Ligue 2,Round 15,true,130,true,1,1,1:1,1,1
+FC Nantes,FC Annecy,Fri 11 Dec 2026 20:00,Ligue 2,Round 15,true,131,true,2,2,2:2,2,2
+Pau FC,AS Saint-Étienne,Sat 12 Dec 2026 14:00,Ligue 2,Round 15,true,132,true,3,3,3:3,3,3
+Red Star FC,Grenoble Foot 38,Sat 12 Dec 2026 14:00,Ligue 2,Round 15,true,133,true,1,0,1:0,1,0
+FC Metz,Stade de Reims,Sat 12 Dec 2026 20:00,Ligue 2,Round 15,true,134,true,1,2,1:2,1,2
+FC Sochaux-Montbéliard,Montpellier Hérault SC,Mon 14 Dec 2026 20:45,Ligue 2,Round 15
+FC Metz,AS Nancy Lorraine,Sat 02 Jan 2027 14:00,Ligue 2,Round 16
+Clermont Foot 63,Pau FC,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+Dijon FCO,FC Nantes,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+USL Dunkerque,US Boulogne CO,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+Grenoble Foot 38,FC Sochaux-Montbéliard,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+Montpellier Hérault SC,En Avant Guingamp,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+Stade de Reims,Stade Lavallois MFC,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+Rodez Aveyron Football,Red Star FC,Sat 02 Jan 2027 19:00,Ligue 2,Round 16
+FC Annecy,AS Saint-Étienne,Mon 04 Jan 2027 20:45,Ligue 2,Round 16
+Dijon FCO,USL Dunkerque,Fri 15 Jan 2027 20:00,Ligue 2,Round 17
+Stade Lavallois MFC,En Avant Guingamp,Fri 15 Jan 2027 20:00,Ligue 2,Round 17
+Montpellier Hérault SC,Clermont Foot 63,Fri 15 Jan 2027 20:00,Ligue 2,Round 17
+AS Nancy Lorraine,Grenoble Foot 38,Fri 15 Jan 2027 20:00,Ligue 2,Round 17
+FC Sochaux-Montbéliard,Rodez Aveyron Football,Fri 15 Jan 2027 20:00,Ligue 2,Round 17
+FC Nantes,FC Metz,Sat 16 Jan 2027 14:00,Ligue 2,Round 17
+Red Star FC,FC Annecy,Sat 16 Jan 2027 14:00,Ligue 2,Round 17
+AS Saint-Étienne,US Boulogne CO,Sat 16 Jan 2027 20:00,Ligue 2,Round 17
+Pau FC,Stade de Reims,Mon 18 Jan 2027 20:45,Ligue 2,Round 17
+US Boulogne CO,FC Sochaux-Montbéliard,Fri 22 Jan 2027 20:00,Ligue 2,Round 18
+USL Dunkerque,FC Nantes,Fri 22 Jan 2027 20:00,Ligue 2,Round 18
+Grenoble Foot 38,Montpellier Hérault SC,Fri 22 Jan 2027 20:00,Ligue 2,Round 18
+Stade Lavallois MFC,Pau FC,Fri 22 Jan 2027 20:00,Ligue 2,Round 18
+Rodez Aveyron Football,FC Annecy,Fri 22 Jan 2027 20:00,Ligue 2,Round 18
+FC Metz,Dijon FCO,Sat 23 Jan 2027 14:00,Ligue 2,Round 18
+Stade de Reims,Red Star FC,Sat 23 Jan 2027 14:00,Ligue 2,Round 18
+Clermont Foot 63,AS Saint-Étienne,Sat 23 Jan 2027 20:00,Ligue 2,Round 18
+En Avant Guingamp,AS Nancy Lorraine,Mon 25 Jan 2027 20:45,Ligue 2,Round 18
+FC Annecy,Grenoble Foot 38,Fri 29 Jan 2027 20:00,Ligue 2,Round 19
+Dijon FCO,Clermont Foot 63,Fri 29 Jan 2027 20:00,Ligue 2,Round 19
+Montpellier Hérault SC,Rodez Aveyron Football,Fri 29 Jan 2027 20:00,Ligue 2,Round 19
+Pau FC,FC Metz,Fri 29 Jan 2027 20:00,Ligue 2,Round 19
+Red Star FC,Stade Lavallois MFC,Fri 29 Jan 2027 20:00,Ligue 2,Round 19
+FC Sochaux-Montbéliard,Stade de Reims,Fri 29 Jan 2027 20:00,Ligue 2,Round 19
+AS Nancy Lorraine,US Boulogne CO,Sat 30 Jan 2027 14:00,Ligue 2,Round 19
+FC Nantes,En Avant Guingamp,Sat 30 Jan 2027 14:00,Ligue 2,Round 19
+AS Saint-Étienne,USL Dunkerque,Sat 30 Jan 2027 20:00,Ligue 2,Round 19
+US Boulogne CO,Clermont Foot 63,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+Grenoble Foot 38,AS Saint-Étienne,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+En Avant Guingamp,USL Dunkerque,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+Stade Lavallois MFC,Dijon FCO,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+FC Metz,FC Annecy,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+Red Star FC,Montpellier Hérault SC,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+Stade de Reims,AS Nancy Lorraine,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+Rodez Aveyron Football,FC Nantes,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+FC Sochaux-Montbéliard,Pau FC,Fri 05 Feb 2027 TBD,Ligue 2,Round 20
+FC Annecy,FC Sochaux-Montbéliard,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+Clermont Foot 63,Stade Lavallois MFC,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+Dijon FCO,Grenoble Foot 38,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+USL Dunkerque,Pau FC,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+Montpellier Hérault SC,Stade de Reims,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+AS Nancy Lorraine,Red Star FC,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+FC Nantes,US Boulogne CO,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+Rodez Aveyron Football,En Avant Guingamp,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+AS Saint-Étienne,FC Metz,Fri 12 Feb 2027 TBD,Ligue 2,Round 21
+US Boulogne CO,AS Saint-Étienne,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+USL Dunkerque,AS Nancy Lorraine,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+Grenoble Foot 38,Rodez Aveyron Football,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+En Avant Guingamp,Clermont Foot 63,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+Stade Lavallois MFC,FC Annecy,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+FC Metz,Montpellier Hérault SC,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+Pau FC,Red Star FC,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+Stade de Reims,FC Nantes,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+FC Sochaux-Montbéliard,Dijon FCO,Fri 19 Feb 2027 TBD,Ligue 2,Round 22
+FC Annecy,Stade de Reims,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+Clermont Foot 63,USL Dunkerque,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+Dijon FCO,AS Nancy Lorraine,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+FC Metz,Grenoble Foot 38,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+Montpellier Hérault SC,Stade Lavallois MFC,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+FC Nantes,Pau FC,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+Red Star FC,En Avant Guingamp,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+Rodez Aveyron Football,US Boulogne CO,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+AS Saint-Étienne,FC Sochaux-Montbéliard,Fri 26 Feb 2027 TBD,Ligue 2,Round 23
+US Boulogne CO,Stade Lavallois MFC,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+USL Dunkerque,Dijon FCO,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+Grenoble Foot 38,Red Star FC,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+Montpellier Hérault SC,FC Annecy,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+AS Nancy Lorraine,FC Nantes,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+Pau FC,Clermont Foot 63,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+Stade de Reims,Rodez Aveyron Football,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+AS Saint-Étienne,En Avant Guingamp,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+FC Sochaux-Montbéliard,FC Metz,Fri 05 Mar 2027 TBD,Ligue 2,Round 24
+FC Annecy,US Boulogne CO,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+Clermont Foot 63,Montpellier Hérault SC,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+En Avant Guingamp,Grenoble Foot 38,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+Stade Lavallois MFC,Stade de Reims,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+FC Metz,USL Dunkerque,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+AS Nancy Lorraine,Pau FC,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+FC Nantes,AS Saint-Étienne,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+Red Star FC,Dijon FCO,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+Rodez Aveyron Football,FC Sochaux-Montbéliard,Fri 12 Mar 2027 TBD,Ligue 2,Round 25
+US Boulogne CO,FC Metz,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+Dijon FCO,FC Annecy,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+USL Dunkerque,Rodez Aveyron Football,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+Grenoble Foot 38,FC Nantes,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+En Avant Guingamp,Stade Lavallois MFC,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+Pau FC,Montpellier Hérault SC,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+Stade de Reims,Clermont Foot 63,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+AS Saint-Étienne,Red Star FC,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+FC Sochaux-Montbéliard,AS Nancy Lorraine,Fri 19 Mar 2027 TBD,Ligue 2,Round 26
+FC Annecy,En Avant Guingamp,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+Clermont Foot 63,Grenoble Foot 38,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+Stade Lavallois MFC,FC Metz,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+Montpellier Hérault SC,USL Dunkerque,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+AS Nancy Lorraine,AS Saint-Étienne,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+FC Nantes,FC Sochaux-Montbéliard,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+Red Star FC,US Boulogne CO,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+Stade de Reims,Pau FC,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+Rodez Aveyron Football,Dijon FCO,Fri 02 Apr 2027 TBD,Ligue 2,Round 27
+US Boulogne CO,Grenoble Foot 38,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+Clermont Foot 63,AS Nancy Lorraine,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+Dijon FCO,Stade de Reims,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+USL Dunkerque,Stade Lavallois MFC,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+En Avant Guingamp,Montpellier Hérault SC,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+FC Metz,FC Nantes,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+Pau FC,Rodez Aveyron Football,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+AS Saint-Étienne,FC Annecy,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+FC Sochaux-Montbéliard,Red Star FC,Fri 09 Apr 2027 TBD,Ligue 2,Round 28
+FC Annecy,USL Dunkerque,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Dijon FCO,En Avant Guingamp,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Grenoble Foot 38,AS Nancy Lorraine,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Stade Lavallois MFC,AS Saint-Étienne,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Montpellier Hérault SC,FC Sochaux-Montbéliard,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Pau FC,US Boulogne CO,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Red Star FC,FC Nantes,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Stade de Reims,FC Metz,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+Rodez Aveyron Football,Clermont Foot 63,Fri 16 Apr 2027 TBD,Ligue 2,Round 29
+US Boulogne CO,USL Dunkerque,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+Grenoble Foot 38,Pau FC,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+En Avant Guingamp,Stade de Reims,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+FC Metz,Clermont Foot 63,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+AS Nancy Lorraine,FC Annecy,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+FC Nantes,Montpellier Hérault SC,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+Red Star FC,Rodez Aveyron Football,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+AS Saint-Étienne,Dijon FCO,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+FC Sochaux-Montbéliard,Stade Lavallois MFC,Fri 23 Apr 2027 TBD,Ligue 2,Round 30
+FC Annecy,Red Star FC,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Clermont Foot 63,FC Nantes,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Dijon FCO,US Boulogne CO,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+USL Dunkerque,FC Sochaux-Montbéliard,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Stade Lavallois MFC,AS Nancy Lorraine,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Montpellier Hérault SC,AS Saint-Étienne,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Pau FC,En Avant Guingamp,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Stade de Reims,Grenoble Foot 38,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+Rodez Aveyron Football,FC Metz,Fri 30 Apr 2027 TBD,Ligue 2,Round 31
+FC Annecy,Pau FC,Fri 07 May 2027 TBD,Ligue 2,Round 32
+US Boulogne CO,Montpellier Hérault SC,Fri 07 May 2027 TBD,Ligue 2,Round 32
+Grenoble Foot 38,Stade Lavallois MFC,Fri 07 May 2027 TBD,Ligue 2,Round 32
+En Avant Guingamp,FC Metz,Fri 07 May 2027 TBD,Ligue 2,Round 32
+AS Nancy Lorraine,Rodez Aveyron Football,Fri 07 May 2027 TBD,Ligue 2,Round 32
+FC Nantes,Dijon FCO,Fri 07 May 2027 TBD,Ligue 2,Round 32
+Red Star FC,USL Dunkerque,Fri 07 May 2027 TBD,Ligue 2,Round 32
+AS Saint-Étienne,Stade de Reims,Fri 07 May 2027 TBD,Ligue 2,Round 32
+FC Sochaux-Montbéliard,Clermont Foot 63,Fri 07 May 2027 TBD,Ligue 2,Round 32
+US Boulogne CO,En Avant Guingamp,Fri 14 May 2027 TBD,Ligue 2,Round 33
+Clermont Foot 63,FC Annecy,Fri 14 May 2027 TBD,Ligue 2,Round 33
+USL Dunkerque,Stade de Reims,Fri 14 May 2027 TBD,Ligue 2,Round 33
+FC Metz,Red Star FC,Fri 14 May 2027 TBD,Ligue 2,Round 33
+Montpellier Hérault SC,AS Nancy Lorraine,Fri 14 May 2027 TBD,Ligue 2,Round 33
+FC Nantes,Stade Lavallois MFC,Fri 14 May 2027 TBD,Ligue 2,Round 33
+Pau FC,Dijon FCO,Fri 14 May 2027 TBD,Ligue 2,Round 33
+Rodez Aveyron Football,AS Saint-Étienne,Fri 14 May 2027 TBD,Ligue 2,Round 33
+FC Sochaux-Montbéliard,Grenoble Foot 38,Fri 14 May 2027 TBD,Ligue 2,Round 33
+FC Annecy,FC Nantes,Sat 22 May 2027 TBD,Ligue 2,Round 34
+Dijon FCO,Montpellier Hérault SC,Sat 22 May 2027 TBD,Ligue 2,Round 34
+Grenoble Foot 38,USL Dunkerque,Sat 22 May 2027 TBD,Ligue 2,Round 34
+En Avant Guingamp,FC Sochaux-Montbéliard,Sat 22 May 2027 TBD,Ligue 2,Round 34
+Stade Lavallois MFC,Rodez Aveyron Football,Sat 22 May 2027 TBD,Ligue 2,Round 34
+AS Nancy Lorraine,FC Metz,Sat 22 May 2027 TBD,Ligue 2,Round 34
+Red Star FC,Clermont Foot 63,Sat 22 May 2027 TBD,Ligue 2,Round 34
+Stade de Reims,US Boulogne CO,Sat 22 May 2027 TBD,Ligue 2,Round 34
+AS Saint-Étienne,Pau FC,Sat 22 May 2027 TBD,Ligue 2,Round 34

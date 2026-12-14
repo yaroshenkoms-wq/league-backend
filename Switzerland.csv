@@ -1,0 +1,133 @@
+﻿home,away,date,league,round,isStarted,id,isCompleted,homeScore,awayScore,actualScore,actualHomeScore,actualAwayScore
+Servette FC,FC Basel,Sat 25 Jul 2026 18:00,Swiss Super League,Round 1,true,1,true,0,1,0:1,0,1
+FC Lausanne-Sport,Grasshoppers,Sat 25 Jul 2026 18:00,Swiss Super League,Round 1,true,2,true,1,1,1:1,1,1
+FC Luzern,FC Thun,Sat 25 Jul 2026 20:30,Swiss Super League,Round 1,true,3,true,1,3,1:3,1,3
+Young Boys,FC Sion,Sun 26 Jul 2026 14:00,Swiss Super League,Round 1,true,4,true,4,2,4:2,4,2
+Lugano,FC Vaduz,Sun 26 Jul 2026 16:30,Swiss Super League,Round 1,true,5,true,2,1,2:1,2,1
+FC Sankt Gallen,FC Zürich,Sun 26 Jul 2026 16:30,Swiss Super League,Round 1,true,6,true,2,1,2:1,2,1
+FC Zürich,Servette FC,Sat 01 Aug 2026 18:00,Swiss Super League,Round 2,true,7,true,2,1,2:1,2,1
+FC Basel,FC Lausanne-Sport,Sat 01 Aug 2026 18:00,Swiss Super League,Round 2,true,8,true,0,1,0:1,0,1
+FC Thun,Young Boys,Sat 01 Aug 2026 20:30,Swiss Super League,Round 2,true,9,true,0,6,0:6,0,6
+FC Vaduz,FC Sankt Gallen,Sun 02 Aug 2026 14:00,Swiss Super League,Round 2,true,10,true,2,3,2:3,2,3
+FC Sion,FC Luzern,Sun 02 Aug 2026 16:30,Swiss Super League,Round 2,true,11,true,3,0,3:0,3,0
+Grasshoppers,Lugano,Sun 02 Aug 2026 16:30,Swiss Super League,Round 2,true,12,true,1,4,1:4,1,4
+FC Lausanne-Sport,Young Boys,Sat 08 Aug 2026 18:00,Swiss Super League,Round 3,true,13,true,2,2,2:2,2,2
+Servette FC,Grasshoppers,Sat 08 Aug 2026 20:30,Swiss Super League,Round 3,true,14,true,2,1,2:1,2,1
+Lugano,FC Zürich,Sun 09 Aug 2026 14:00,Swiss Super League,Round 3,true,15,true,5,0,5:0,5,0
+FC Basel,FC Thun,Sun 09 Aug 2026 16:30,Swiss Super League,Round 3,true,16,true,4,2,4:2,4,2
+FC Sion,FC Vaduz,Sun 09 Aug 2026 16:30,Swiss Super League,Round 3,true,17,true,3,2,3:2,3,2
+FC Sankt Gallen,FC Luzern,Sun 09 Aug 2026 16:30,Swiss Super League,Round 3,true,18,true,2,2,2:2,2,2
+FC Luzern,FC Lausanne-Sport,Sat 22 Aug 2026 18:00,Swiss Super League,Round 4,true,19,true,1,0,1:0,1,0
+FC Zürich,FC Basel,Sat 22 Aug 2026 20:30,Swiss Super League,Round 4,true,20,true,1,2,1:2,1,2
+Young Boys,FC Vaduz,Sun 23 Aug 2026 14:00,Swiss Super League,Round 4,true,21,true,4,2,4:2,4,2
+Grasshoppers,FC Sion,Tue 15 Sep 2026 19:00,Swiss Super League,Round 4,true,22,true,2,5,2:5,2,5
+FC Thun,Servette FC,Wed 16 Sep 2026 19:00,Swiss Super League,Round 4,true,23,true,2,4,2:4,2,4
+Lugano,FC Sankt Gallen,Wed 16 Sep 2026 19:00,Swiss Super League,Round 4,true,24,true,4,1,4:1,4,1
+Servette FC,FC Luzern,Sat 29 Aug 2026 18:00,Swiss Super League,Round 5,true,25,true,1,1,1:1,1,1
+FC Lausanne-Sport,FC Zürich,Sat 29 Aug 2026 18:00,Swiss Super League,Round 5,true,26,true,2,3,2:3,2,3
+Young Boys,FC Basel,Sat 29 Aug 2026 20:30,Swiss Super League,Round 5,true,27,true,3,3,3:3,3,3
+FC Sion,Lugano,Sun 30 Aug 2026 14:00,Swiss Super League,Round 5,true,28,true,1,2,1:2,1,2
+FC Sankt Gallen,FC Thun,Sun 30 Aug 2026 16:30,Swiss Super League,Round 5,true,29,true,3,4,3:4,3,4
+FC Vaduz,Grasshoppers,Sun 30 Aug 2026 16:30,Swiss Super League,Round 5,true,30,true,5,2,5:2,5,2
+FC Zürich,Young Boys,Tue 01 Sep 2026 20:30,Swiss Super League,Round 6,true,31,true,2,4,2:4,2,4
+FC Thun,FC Lausanne-Sport,Wed 02 Sep 2026 20:30,Swiss Super League,Round 6,true,32,true,0,0,0:0,0,0
+FC Luzern,FC Vaduz,Wed 02 Sep 2026 20:30,Swiss Super League,Round 6,true,33,true,2,1,2:1,2,1
+Grasshoppers,FC Sankt Gallen,Wed 02 Sep 2026 20:30,Swiss Super League,Round 6,true,34,true,2,0,2:0,2,0
+Lugano,Servette FC,Thu 03 Sep 2026 20:30,Swiss Super League,Round 6,true,35,true,1,0,1:0,1,0
+FC Basel,FC Sion,Thu 03 Sep 2026 20:30,Swiss Super League,Round 6,true,36,true,1,2,1:2,1,2
+Young Boys,FC Luzern,Sat 05 Sep 2026 18:00,Swiss Super League,Round 7,true,37,true,3,3,3:3,3,3
+FC Vaduz,FC Lausanne-Sport,Sat 05 Sep 2026 18:00,Swiss Super League,Round 7,true,38,true,3,1,3:1,3,1
+Grasshoppers,FC Zürich,Sat 05 Sep 2026 20:30,Swiss Super League,Round 7,true,39,true,2,2,2:2,2,2
+Servette FC,FC Sankt Gallen,Sun 06 Sep 2026 14:00,Swiss Super League,Round 7,true,40,true,0,2,0:2,0,2
+FC Sion,FC Thun,Sun 06 Sep 2026 16:30,Swiss Super League,Round 7,true,41,true,3,2,3:2,3,2
+FC Basel,Lugano,Sun 06 Sep 2026 16:30,Swiss Super League,Round 7,true,42,true,1,3,1:3,1,3
+FC Sankt Gallen,FC Sion,Sat 12 Sep 2026 18:00,Swiss Super League,Round 8,true,43,true,0,3,0:3,0,3
+FC Thun,Grasshoppers,Sat 12 Sep 2026 18:00,Swiss Super League,Round 8,true,44,true,0,1,0:1,0,1
+Lugano,Young Boys,Sat 12 Sep 2026 19:00,Swiss Super League,Round 8,true,45,true,2,2,2:2,2,2
+FC Zürich,FC Vaduz,Sun 13 Sep 2026 14:00,Swiss Super League,Round 8,true,46,true,2,1,2:1,2,1
+FC Luzern,FC Basel,Sun 13 Sep 2026 16:30,Swiss Super League,Round 8,true,47,true,2,4,2:4,2,4
+FC Lausanne-Sport,Servette FC,Sun 13 Sep 2026 16:30,Swiss Super League,Round 8,true,48,true,0,1,0:1,0,1
+FC Sion,FC Zürich,Sat 19 Sep 2026 18:00,Swiss Super League,Round 9,true,49,true,1,1,1:1,1,1
+FC Luzern,Grasshoppers,Sat 19 Sep 2026 18:00,Swiss Super League,Round 9,true,50,true,5,1,5:1,5,1
+Young Boys,Servette FC,Sat 19 Sep 2026 18:00,Swiss Super League,Round 9,true,51,true,3,2,3:2,3,2
+FC Vaduz,FC Thun,Sun 20 Sep 2026 14:00,Swiss Super League,Round 9,true,52,true,1,2,1:2,1,2
+FC Lausanne-Sport,Lugano,Sun 20 Sep 2026 16:30,Swiss Super League,Round 9,true,53,true,0,4,0:4,0,4
+FC Basel,FC Sankt Gallen,Sun 20 Sep 2026 16:30,Swiss Super League,Round 9,true,54,true,1,3,1:3,1,3
+Lugano,FC Luzern,Sat 10 Oct 2026 18:00,Swiss Super League,Round 10,true,55,true,4,0,4:0,4,0
+FC Zürich,FC Thun,Sat 10 Oct 2026 18:00,Swiss Super League,Round 10,true,56,true,4,2,4:2,4,2
+Servette FC,FC Sion,Sat 10 Oct 2026 18:00,Swiss Super League,Round 10,true,57,true,3,0,3:0,3,0
+Grasshoppers,Young Boys,Sun 11 Oct 2026 14:00,Swiss Super League,Round 10,true,58,true,0,2,0:2,0,2
+FC Vaduz,FC Basel,Sun 11 Oct 2026 16:30,Swiss Super League,Round 10,true,59,true,3,0,3:0,3,0
+FC Sankt Gallen,FC Lausanne-Sport,Sun 11 Oct 2026 16:30,Swiss Super League,Round 10,true,60,true,1,0,1:0,1,0
+Servette FC,FC Vaduz,Sat 24 Oct 2026 18:00,Swiss Super League,Round 11,true,61,true,2,1,2:1,2,1
+FC Zürich,FC Luzern,Sat 24 Oct 2026 18:00,Swiss Super League,Round 11,true,62,true,2,1,2:1,2,1
+Young Boys,FC Sankt Gallen,Sat 24 Oct 2026 20:30,Swiss Super League,Round 11,true,63,true,2,0,2:0,2,0
+FC Thun,Lugano,Sun 25 Oct 2026 14:00,Swiss Super League,Round 11,true,64,true,2,3,2:3,2,3
+FC Basel,Grasshoppers,Sun 25 Oct 2026 16:30,Swiss Super League,Round 11,true,65,true,0,0,0:0,0,0
+FC Sion,FC Lausanne-Sport,Sun 25 Oct 2026 16:30,Swiss Super League,Round 11,true,66,true,1,0,1:0,1,0
+FC Sankt Gallen,Servette FC,Sat 31 Oct 2026 18:00,Swiss Super League,Round 12,true,67,true,2,1,2:1,2,1
+Grasshoppers,FC Vaduz,Sat 31 Oct 2026 18:00,Swiss Super League,Round 12,true,68,true,2,2,2:2,2,2
+FC Luzern,FC Sion,Sat 31 Oct 2026 20:30,Swiss Super League,Round 12,true,69,true,1,1,1:1,1,1
+Young Boys,FC Zürich,Sun 01 Nov 2026 14:00,Swiss Super League,Round 12,true,70,true,3,5,3:5,3,5
+FC Lausanne-Sport,FC Thun,Sun 01 Nov 2026 16:30,Swiss Super League,Round 12,true,71,true,4,5,4:5,4,5
+Lugano,FC Basel,Sun 01 Nov 2026 16:30,Swiss Super League,Round 12,true,72,true,2,1,2:1,2,1
+FC Vaduz,FC Sion,Sat 07 Nov 2026 18:00,Swiss Super League,Round 13,true,73,true,0,4,0:4,0,4
+FC Luzern,Young Boys,Sat 07 Nov 2026 18:00,Swiss Super League,Round 13,true,74,true,2,3,2:3,2,3
+Grasshoppers,FC Lausanne-Sport,Sat 07 Nov 2026 20:30,Swiss Super League,Round 13,true,75,true,1,1,1:1,1,1
+FC Sankt Gallen,Lugano,Sun 08 Nov 2026 14:00,Swiss Super League,Round 13,true,76,true,5,0,5:0,5,0
+FC Thun,FC Basel,Sun 08 Nov 2026 16:30,Swiss Super League,Round 13,true,77,true,3,3,3:3,3,3
+Servette FC,FC Zürich,Sun 08 Nov 2026 16:30,Swiss Super League,Round 13,true,78,true,0,0,0:0,0,0
+Lugano,Grasshoppers,Sat 21 Nov 2026 18:00,Swiss Super League,Round 14,true,79,true,2,1,2:1,2,1
+Young Boys,FC Thun,Sat 21 Nov 2026 18:00,Swiss Super League,Round 14,true,80,true,3,2,3:2,3,2
+FC Sion,Servette FC,Sat 21 Nov 2026 20:30,Swiss Super League,Round 14,true,81,true,2,0,2:0,2,0
+FC Zürich,FC Sankt Gallen,Sun 22 Nov 2026 14:00,Swiss Super League,Round 14,true,82,true,2,2,2:2,2,2
+FC Lausanne-Sport,FC Vaduz,Sun 22 Nov 2026 16:30,Swiss Super League,Round 14,true,83,true,2,2,2:2,2,2
+FC Basel,FC Luzern,Sun 22 Nov 2026 16:30,Swiss Super League,Round 14,true,84,true,0,2,0:2,0,2
+Grasshoppers,FC Basel,Sat 28 Nov 2026 18:00,Swiss Super League,Round 15,true,85,true,2,1,2:1,2,1
+FC Vaduz,FC Zürich,Sat 28 Nov 2026 18:00,Swiss Super League,Round 15,true,86,true,2,2,2:2,2,2
+Servette FC,FC Lausanne-Sport,Sat 28 Nov 2026 20:30,Swiss Super League,Round 15,true,87,true,0,0,0:0,0,0
+FC Luzern,Lugano,Sun 29 Nov 2026 14:00,Swiss Super League,Round 15,true,88,true,2,2,2:2,2,2
+FC Sion,Young Boys,Sun 29 Nov 2026 16:30,Swiss Super League,Round 15,true,89,true,0,1,0:1,0,1
+FC Thun,FC Sankt Gallen,Sun 29 Nov 2026 16:30,Swiss Super League,Round 15,true,90,true,2,0,2:0,2,0
+FC Vaduz,Young Boys,Sat 05 Dec 2026 18:00,Swiss Super League,Round 16,true,91,true,0,1,0:1,0,1
+FC Thun,FC Luzern,Sat 05 Dec 2026 18:00,Swiss Super League,Round 16,true,92,true,3,3,3:3,3,3
+FC Zürich,Lugano,Sat 05 Dec 2026 20:30,Swiss Super League,Round 16,true,93,true,1,1,1:1,1,1
+FC Basel,Servette FC,Sun 06 Dec 2026 14:00,Swiss Super League,Round 16,true,94,true,1,1,1:1,1,1
+FC Lausanne-Sport,FC Sion,Sun 06 Dec 2026 16:30,Swiss Super League,Round 16,true,95,true,2,2,2:2,2,2
+FC Sankt Gallen,Grasshoppers,Sun 06 Dec 2026 16:30,Swiss Super League,Round 16,true,96,true,3,1,3:1,3,1
+FC Zürich,Grasshoppers,Sat 12 Dec 2026 18:00,Swiss Super League,Round 17
+FC Sankt Gallen,FC Vaduz,Sat 12 Dec 2026 18:00,Swiss Super League,Round 17
+Young Boys,FC Lausanne-Sport,Sat 12 Dec 2026 20:30,Swiss Super League,Round 17
+FC Luzern,Servette FC,Sun 13 Dec 2026 14:00,Swiss Super League,Round 17
+Lugano,FC Thun,Sun 13 Dec 2026 16:30,Swiss Super League,Round 17
+FC Sion,FC Basel,Sun 13 Dec 2026 16:30,Swiss Super League,Round 17
+Grasshoppers,FC Luzern,Sat 19 Dec 2026 18:00,Swiss Super League,Round 18
+FC Lausanne-Sport,FC Sankt Gallen,Sat 19 Dec 2026 18:00,Swiss Super League,Round 18
+FC Basel,FC Zürich,Sat 19 Dec 2026 20:30,Swiss Super League,Round 18
+FC Thun,FC Sion,Sun 20 Dec 2026 14:00,Swiss Super League,Round 18
+Servette FC,Young Boys,Sun 20 Dec 2026 16:30,Swiss Super League,Round 18
+FC Vaduz,Lugano,Sun 20 Dec 2026 16:30,Swiss Super League,Round 18
+Servette FC,FC Thun,Sat 16 Jan 2027 18:00,Swiss Super League,Round 19
+FC Basel,FC Vaduz,Sat 16 Jan 2027 18:00,Swiss Super League,Round 19
+Young Boys,Lugano,Sat 16 Jan 2027 20:30,Swiss Super League,Round 19
+FC Zürich,FC Lausanne-Sport,Sun 17 Jan 2027 14:00,Swiss Super League,Round 19
+FC Luzern,FC Sankt Gallen,Sun 17 Jan 2027 16:30,Swiss Super League,Round 19
+FC Sion,Grasshoppers,Sun 17 Jan 2027 16:30,Swiss Super League,Round 19
+FC Thun,FC Zürich,Sat 23 Jan 2027 18:00,Swiss Super League,Round 20
+FC Vaduz,FC Luzern,Sat 23 Jan 2027 18:00,Swiss Super League,Round 20
+Grasshoppers,Servette FC,Sat 23 Jan 2027 20:30,Swiss Super League,Round 20
+FC Lausanne-Sport,FC Basel,Sun 24 Jan 2027 14:00,Swiss Super League,Round 20
+FC Sankt Gallen,Young Boys,Sun 24 Jan 2027 16:30,Swiss Super League,Round 20
+Lugano,FC Sion,Sun 24 Jan 2027 16:30,Swiss Super League,Round 20
+Lugano,FC Lausanne-Sport,Sat 30 Jan 2027 18:00,Swiss Super League,Round 21
+Grasshoppers,FC Thun,Sat 30 Jan 2027 18:00,Swiss Super League,Round 21
+FC Basel,Young Boys,Sat 30 Jan 2027 20:30,Swiss Super League,Round 21
+FC Sion,FC Sankt Gallen,Sun 31 Jan 2027 14:00,Swiss Super League,Round 21
+FC Luzern,FC Zürich,Sun 31 Jan 2027 16:30,Swiss Super League,Round 21
+FC Vaduz,Servette FC,Sun 31 Jan 2027 16:30,Swiss Super League,Round 21
+FC Lausanne-Sport,FC Luzern,Sat 06 Feb 2027 18:00,Swiss Super League,Round 22
+FC Thun,FC Vaduz,Sat 06 Feb 2027 18:00,Swiss Super League,Round 22
+FC Sankt Gallen,FC Basel,Sat 06 Feb 2027 20:30,Swiss Super League,Round 22
+FC Zürich,FC Sion,Sun 07 Feb 2027 14:00,Swiss Super League,Round 22
+Young Boys,Grasshoppers,Sun 07 Feb 2027 16:30,Swiss Super League,Round 22
+Servette FC,Lugano,Sun 07 Feb 2027 16:30,Swiss Super League,Round 22

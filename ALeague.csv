@@ -1,0 +1,157 @@
+﻿home,away,date,league,round,isStarted,id,isCompleted,homeScore,awayScore,actualScore,actualHomeScore,actualAwayScore
+Sydney,Western Sydney Wanderers,Fri 16 Oct 2026 20:00,A-League Men,Round 1,true,1,true,0,0,0:0,0,0
+Auckland,Melbourne City,Sat 17 Oct 2026 15:00,A-League Men,Round 1,true,2,true,3,1,3:1,3,1
+Macarthur,Perth Glory,Sat 17 Oct 2026 17:00,A-League Men,Round 1,true,3,true,2,1,2:1,2,1
+Central Coast Mariners,Newcastle Jets,Sat 17 Oct 2026 19:40,A-League Men,Round 1,true,4,true,2,2,2:2,2,2
+Wellington Phoenix,Melbourne Victory,Sun 18 Oct 2026 13:00,A-League Men,Round 1,true,5,true,2,1,2:1,2,1
+Brisbane Roar,Perth Glory,Fri 23 Oct 2026 20:00,A-League Men,Round 2,true,6,true,2,1,2:1,2,1
+Newcastle Jets,Macarthur,Sat 24 Oct 2026 15:00,A-League Men,Round 2,true,7,true,1,1,1:1,1,1
+Western Sydney Wanderers,Auckland,Sat 24 Oct 2026 17:00,A-League Men,Round 2,true,8,true,5,2,5:2,5,2
+Melbourne Victory,Melbourne City,Sat 24 Oct 2026 19:40,A-League Men,Round 2,true,9,true,1,1,1:1,1,1
+Wellington Phoenix,Central Coast Mariners,Sun 25 Oct 2026 13:00,A-League Men,Round 2,true,10,true,2,0,2:0,2,0
+Sydney,Adelaide United,Sun 25 Oct 2026 15:00,A-League Men,Round 2,true,11,true,2,1,2:1,2,1
+Brisbane Roar,Auckland,Fri 30 Oct 2026 20:00,A-League Men,Round 3,true,12,true,1,1,1:1,1,1
+Newcastle Jets,Wellington Phoenix,Sat 31 Oct 2026 15:00,A-League Men,Round 3,true,13,true,0,3,0:3,0,3
+Melbourne City,Sydney,Sat 31 Oct 2026 17:00,A-League Men,Round 3,true,14,true,2,1,2:1,2,1
+Macarthur,Western Sydney Wanderers,Sat 31 Oct 2026 19:40,A-League Men,Round 3,true,15,true,0,0,0:0,0,0
+Melbourne Victory,Central Coast Mariners,Sun 01 Nov 2026 15:00,A-League Men,Round 3,true,16,true,1,1,1:1,1,1
+Perth Glory,Adelaide United,Sun 01 Nov 2026 19:00,A-League Men,Round 3,true,17,true,4,0,4:0,4,0
+Sydney,Central Coast Mariners,Fri 06 Nov 2026 19:40,A-League Men,Round 4,true,18,true,4,1,4:1,4,1
+Auckland,Wellington Phoenix,Sat 07 Nov 2026 15:00,A-League Men,Round 4,true,19,true,0,0,0:0,0,0
+Melbourne City,Western Sydney Wanderers,Sat 07 Nov 2026 19:40,A-League Men,Round 4,true,20,true,2,1,2:1,2,1
+Perth Glory,Newcastle Jets,Sat 07 Nov 2026 21:45,A-League Men,Round 4,true,21,true,2,1,2:1,2,1
+Macarthur,Brisbane Roar,Sun 08 Nov 2026 15:00,A-League Men,Round 4,true,22,true,1,2,1:2,1,2
+Adelaide United,Melbourne Victory,Sun 08 Nov 2026 17:00,A-League Men,Round 4,true,23,true,2,2,2:2,2,2
+Western Sydney Wanderers,Adelaide United,Fri 20 Nov 2026 19:40,A-League Men,Round 5,true,24,true,4,2,4:2,4,2
+Auckland,Melbourne Victory,Sat 21 Nov 2026 15:00,A-League Men,Round 5,true,25,true,1,1,1:1,1,1
+Central Coast Mariners,Perth Glory,Sat 21 Nov 2026 17:00,A-League Men,Round 5,true,26,true,0,0,0:0,0,0
+Brisbane Roar,Sydney,Sat 21 Nov 2026 19:40,A-League Men,Round 5,true,27,true,0,0,0:0,0,0
+Wellington Phoenix,Macarthur,Sun 22 Nov 2026 13:00,A-League Men,Round 5,true,28,true,1,2,1:2,1,2
+Macarthur,Melbourne City,Fri 27 Nov 2026 19:40,A-League Men,Round 6,true,29,true,2,0,2:0,2,0
+Central Coast Mariners,Auckland,Sat 28 Nov 2026 19:40,A-League Men,Round 6,true,30,true,2,3,2:3,2,3
+Western Sydney Wanderers,Perth Glory,Sat 05 Dec 2026 19:40,A-League Men,Round 7,true,31,true,1,0,1:0,1,0
+Wellington Phoenix,Adelaide United,Sun 06 Dec 2026 13:00,A-League Men,Round 7,true,32,true,2,1,2:1,2,1
+Sydney,Melbourne Victory,Sun 06 Dec 2026 17:00,A-League Men,Round 7,true,33,true,2,2,2:2,2,2
+Adelaide United,Macarthur,Fri 11 Dec 2026 19:40,A-League Men,Round 8,true,34,true,0,1,0:1,0,1
+Perth Glory,Melbourne City,Fri 11 Dec 2026 21:45,A-League Men,Round 8,true,35,true,0,1,0:1,0,1
+Auckland,Sydney,Sat 12 Dec 2026 15:00,A-League Men,Round 8,true,36,true,0,1,0:1,0,1
+Central Coast Mariners,Brisbane Roar,Sat 12 Dec 2026 17:00,A-League Men,Round 8,true,37,true,0,1,0:1,0,1
+Melbourne Victory,Newcastle Jets,Sat 12 Dec 2026 19:40,A-League Men,Round 8,true,38,true,2,1,2:1,2,1
+Western Sydney Wanderers,Wellington Phoenix,Sun 13 Dec 2026 19:00,A-League Men,Round 8,true,39,true,1,6,1:6,1,6
+Adelaide United,Brisbane Roar,Tue 15 Dec 2026 19:30,A-League Men,Round 9
+Sydney,Perth Glory,Fri 18 Dec 2026 19:40,A-League Men,Round 9
+Wellington Phoenix,Auckland,Sat 19 Dec 2026 15:00,A-League Men,Round 9
+Brisbane Roar,Western Sydney Wanderers,Sat 19 Dec 2026 17:00,A-League Men,Round 9
+Melbourne City,Melbourne Victory,Sat 19 Dec 2026 19:40,A-League Men,Round 9
+Adelaide United,Newcastle Jets,Sun 20 Dec 2026 17:00,A-League Men,Round 9
+Macarthur,Central Coast Mariners,Mon 21 Dec 2026 19:00,A-League Men,Round 9
+Western Sydney Wanderers,Newcastle Jets,Sat 26 Dec 2026 19:40,A-League Men,Round 10
+Melbourne City,Auckland,Sun 27 Dec 2026 18:00,A-League Men,Round 10
+Adelaide United,Central Coast Mariners,Sun 27 Dec 2026 20:00,A-League Men,Round 10
+Sydney,Macarthur,Mon 28 Dec 2026 19:00,A-League Men,Round 10
+Melbourne Victory,Wellington Phoenix,Tue 29 Dec 2026 19:00,A-League Men,Round 10
+Brisbane Roar,Perth Glory,Wed 30 Dec 2026 19:40,A-League Men,Round 10
+Central Coast Mariners,Melbourne City,Thu 31 Dec 2026 19:00,A-League Men,Round 11
+Auckland,Adelaide United,Fri 01 Jan 2027 15:00,A-League Men,Round 11
+Western Sydney Wanderers,Macarthur,Fri 01 Jan 2027 19:00,A-League Men,Round 11
+Wellington Phoenix,Newcastle Jets,Sat 02 Jan 2027 15:00,A-League Men,Round 11
+Sydney,Brisbane Roar,Sat 02 Jan 2027 19:40,A-League Men,Round 11
+Melbourne Victory,Perth Glory,Sun 03 Jan 2027 17:00,A-League Men,Round 11
+Central Coast Mariners,Western Sydney Wanderers,Fri 08 Jan 2027 19:40,A-League Men,Round 12
+Perth Glory,Macarthur,Fri 08 Jan 2027 21:45,A-League Men,Round 12
+Newcastle Jets,Auckland,Sat 09 Jan 2027 17:00,A-League Men,Round 12
+Brisbane Roar,Melbourne Victory,Sat 09 Jan 2027 18:00,A-League Men,Round 12
+Adelaide United,Sydney,Sat 09 Jan 2027 19:40,A-League Men,Round 12
+Melbourne City,Wellington Phoenix,Sun 10 Jan 2027 17:00,A-League Men,Round 12
+Macarthur,Wellington Phoenix,Thu 14 Jan 2027 19:40,A-League Men,Round 13
+Melbourne Victory,Auckland,Fri 15 Jan 2027 19:40,A-League Men,Round 13
+Melbourne City,Brisbane Roar,Sat 16 Jan 2027 17:00,A-League Men,Round 13
+Sydney,Newcastle Jets,Sat 16 Jan 2027 19:40,A-League Men,Round 13
+Perth Glory,Central Coast Mariners,Sat 16 Jan 2027 21:45,A-League Men,Round 13
+Adelaide United,Western Sydney Wanderers,Sun 17 Jan 2027 17:00,A-League Men,Round 13
+Newcastle Jets,Melbourne City,Tue 19 Jan 2027 19:00,A-League Men,Round 13
+Western Sydney Wanderers,Melbourne City,Fri 22 Jan 2027 19:40,A-League Men,Round 14
+Brisbane Roar,Wellington Phoenix,Sat 23 Jan 2027 17:00,A-League Men,Round 14
+Newcastle Jets,Central Coast Mariners,Sat 23 Jan 2027 19:40,A-League Men,Round 14
+Auckland,Perth Glory,Sun 24 Jan 2027 13:00,A-League Men,Round 14
+Macarthur,Adelaide United,Mon 25 Jan 2027 19:00,A-League Men,Round 14
+Melbourne Victory,Sydney,Tue 26 Jan 2027 17:00,A-League Men,Round 14
+Adelaide United,Melbourne City,Fri 29 Jan 2027 19:40,A-League Men,Round 15
+Wellington Phoenix,Perth Glory,Sat 30 Jan 2027 15:00,A-League Men,Round 15
+Newcastle Jets,Melbourne Victory,Sat 30 Jan 2027 17:00,A-League Men,Round 15
+Western Sydney Wanderers,Sydney,Sat 30 Jan 2027 19:40,A-League Men,Round 15
+Auckland,Brisbane Roar,Sun 31 Jan 2027 13:00,A-League Men,Round 15
+Central Coast Mariners,Macarthur,Sun 31 Jan 2027 17:00,A-League Men,Round 15
+Newcastle Jets,Perth Glory,Fri 05 Feb 2027 19:40,A-League Men,Round 16
+Wellington Phoenix,Western Sydney Wanderers,Sat 06 Feb 2027 15:00,A-League Men,Round 16
+Macarthur,Auckland,Sat 06 Feb 2027 17:00,A-League Men,Round 16
+Adelaide United,Melbourne Victory,Sat 06 Feb 2027 19:40,A-League Men,Round 16
+Sydney,Melbourne City,Sun 07 Feb 2027 17:00,A-League Men,Round 16
+Brisbane Roar,Central Coast Mariners,Sun 07 Feb 2027 18:00,A-League Men,Round 16
+Auckland,Wellington Phoenix,Sat 13 Feb 2027 15:00,A-League Men,Round 17
+Newcastle Jets,Brisbane Roar,Sat 13 Feb 2027 17:00,A-League Men,Round 17
+Melbourne City,Central Coast Mariners,Sat 13 Feb 2027 19:40,A-League Men,Round 17
+Melbourne Victory,Western Sydney Wanderers,Sun 14 Feb 2027 17:00,A-League Men,Round 17
+Brisbane Roar,Macarthur,Fri 19 Feb 2027 20:00,A-League Men,Round 18
+Perth Glory,Sydney,Sat 20 Feb 2027 20:00,A-League Men,Round 18
+Newcastle Jets,Adelaide United,Sun 21 Feb 2027 17:00,A-League Men,Round 18
+Newcastle Jets,Western Sydney Wanderers,Fri 26 Feb 2027 19:40,A-League Men,Round 19
+Sydney,Auckland,Sat 27 Feb 2027 17:00,A-League Men,Round 19
+Melbourne Victory,Macarthur,Sat 27 Feb 2027 19:40,A-League Men,Round 19
+Perth Glory,Brisbane Roar,Sat 27 Feb 2027 21:45,A-League Men,Round 19
+Central Coast Mariners,Adelaide United,Sun 28 Feb 2027 15:00,A-League Men,Round 19
+Melbourne City,Wellington Phoenix,Sun 28 Feb 2027 16:00,A-League Men,Round 19
+Adelaide United,Perth Glory,Fri 05 Mar 2027 19:40,A-League Men,Round 20
+Wellington Phoenix,Sydney,Sat 06 Mar 2027 15:00,A-League Men,Round 20
+Macarthur,Newcastle Jets,Sat 06 Mar 2027 17:00,A-League Men,Round 20
+Melbourne Victory,Melbourne City,Sat 06 Mar 2027 19:40,A-League Men,Round 20
+Auckland,Central Coast Mariners,Sun 07 Mar 2027 13:00,A-League Men,Round 20
+Western Sydney Wanderers,Brisbane Roar,Sun 07 Mar 2027 15:00,A-League Men,Round 20
+Western Sydney Wanderers,Melbourne City,Fri 12 Mar 2027 19:40,A-League Men,Round 21
+Auckland,Newcastle Jets,Sat 13 Mar 2027 15:00,A-League Men,Round 21
+Central Coast Mariners,Wellington Phoenix,Sat 13 Mar 2027 17:00,A-League Men,Round 21
+Macarthur,Sydney,Sat 13 Mar 2027 19:40,A-League Men,Round 21
+Brisbane Roar,Adelaide United,Sun 14 Mar 2027 17:00,A-League Men,Round 21
+Perth Glory,Melbourne Victory,Sun 14 Mar 2027 19:00,A-League Men,Round 21
+Central Coast Mariners,Perth Glory,Fri 19 Mar 2027 19:40,A-League Men,Round 22
+Wellington Phoenix,Macarthur,Sat 20 Mar 2027 15:00,A-League Men,Round 22
+Western Sydney Wanderers,Auckland,Sat 20 Mar 2027 17:00,A-League Men,Round 22
+Newcastle Jets,Sydney,Sat 20 Mar 2027 19:40,A-League Men,Round 22
+Melbourne City,Adelaide United,Sun 21 Mar 2027 15:00,A-League Men,Round 22
+Brisbane Roar,Melbourne Victory,Sun 21 Mar 2027 17:00,A-League Men,Round 22
+Adelaide United,Wellington Phoenix,Fri 02 Apr 2027 19:40,A-League Men,Round 23
+Brisbane Roar,Melbourne City,Sat 03 Apr 2027 17:00,A-League Men,Round 23
+Sydney,Western Sydney Wanderers,Sat 03 Apr 2027 19:40,A-League Men,Round 23
+Perth Glory,Newcastle Jets,Sat 03 Apr 2027 21:45,A-League Men,Round 23
+Auckland,Macarthur,Sun 04 Apr 2027 13:00,A-League Men,Round 23
+Central Coast Mariners,Melbourne Victory,Sun 04 Apr 2027 15:00,A-League Men,Round 23
+Wellington Phoenix,Brisbane Roar,Fri 09 Apr 2027 17:00,A-League Men,Round 24
+Melbourne City,Macarthur,Fri 09 Apr 2027 19:40,A-League Men,Round 24
+Newcastle Jets,Adelaide United,Sat 10 Apr 2027 17:00,A-League Men,Round 24
+Melbourne Victory,Sydney,Sat 10 Apr 2027 19:40,A-League Men,Round 24
+Perth Glory,Auckland,Sat 10 Apr 2027 21:45,A-League Men,Round 24
+Western Sydney Wanderers,Central Coast Mariners,Sun 11 Apr 2027 15:00,A-League Men,Round 24
+Melbourne City,Perth Glory,Fri 16 Apr 2027 19:40,A-League Men,Round 25
+Wellington Phoenix,Newcastle Jets,Sat 17 Apr 2027 15:00,A-League Men,Round 25
+Central Coast Mariners,Sydney,Sat 17 Apr 2027 17:00,A-League Men,Round 25
+Melbourne Victory,Adelaide United,Sat 17 Apr 2027 19:40,A-League Men,Round 25
+Auckland,Brisbane Roar,Sun 18 Apr 2027 13:00,A-League Men,Round 25
+Macarthur,Western Sydney Wanderers,Sun 18 Apr 2027 15:00,A-League Men,Round 25
+Sydney,Auckland,Fri 23 Apr 2027 19:40,A-League Men,Round 26
+Wellington Phoenix,Melbourne City,Sat 24 Apr 2027 15:00,A-League Men,Round 26
+Adelaide United,Brisbane Roar,Sat 24 Apr 2027 19:40,A-League Men,Round 26
+Perth Glory,Western Sydney Wanderers,Sat 24 Apr 2027 21:45,A-League Men,Round 26
+Newcastle Jets,Central Coast Mariners,Sun 25 Apr 2027 15:00,A-League Men,Round 26
+Macarthur,Melbourne Victory,Mon 26 Apr 2027 19:00,A-League Men,Round 26
+Brisbane Roar,Newcastle Jets,Fri 30 Apr 2027 20:00,A-League Men,Round 27
+Perth Glory,Wellington Phoenix,Fri 30 Apr 2027 21:45,A-League Men,Round 27
+Melbourne City,Central Coast Mariners,Sat 01 May 2027 15:00,A-League Men,Round 27
+Adelaide United,Auckland,Sat 01 May 2027 17:00,A-League Men,Round 27
+Macarthur,Sydney,Sat 01 May 2027 19:40,A-League Men,Round 27
+Western Sydney Wanderers,Melbourne Victory,Sun 02 May 2027 15:00,A-League Men,Round 27
+Sydney,Wellington Phoenix,Fri 07 May 2027 19:40,A-League Men,Round 28
+Perth Glory,Adelaide United,Fri 07 May 2027 21:45,A-League Men,Round 28
+Auckland,Western Sydney Wanderers,Sat 08 May 2027 15:00,A-League Men,Round 28
+Melbourne City,Newcastle Jets,Sat 08 May 2027 17:00,A-League Men,Round 28
+Central Coast Mariners,Macarthur,Sat 08 May 2027 19:40,A-League Men,Round 28
+Melbourne Victory,Brisbane Roar,Sun 09 May 2027 15:00,A-League Men,Round 28

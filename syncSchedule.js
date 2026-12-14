@@ -13,7 +13,8 @@
 
 const fs = require('fs');
 const path = require('path');
-const { makeTeamResolver, makeMatchId, teamMatchScore } = require('./matchUtils');
+const { makeTeamResolver, makeMatchId, teamMatchScore, kickoffTime } = require('./matchUtils');
+const { OPENFOOTBALL_BASE, parseOpenfootball, declaredMatches, normalizeExtraRows } = require('./openCalendar');
 
 const SEASON = 2026;
 
@@ -37,6 +38,16 @@ const LEAGUES = [
   { name: 'Scottish Premiership', file: 'ScottishPremiership.csv', feed: 'scottish-premiership', footballData: 'SC0', tz: 'Europe/London', secondary: true, growing: true },
   // Сборные: клубных названий нет, к клубам приводить нельзя (national). Время — по центральноевропейскому, как у УЕФА
   { name: 'Nations League', file: 'NationsLeague.csv', feed: 'nations-league', tz: 'Europe/Paris', competition: true, national: true, secondary: true },
+  { name: 'Ligue 2', file: 'Ligue2.csv', feed: 'ligue-2', footballData: 'F2', tz: 'Europe/Paris', secondary: true },
+  // Австралия: второго источника счёта нет, после регулярного сезона добавляется плей-офф
+  { name: 'A-League Men', file: 'ALeague.csv', feed: 'aleague-men', tz: 'Australia/Sydney', secondary: true, growing: true },
+  // Календарь — openfootball (openCalendar.js), счёт — football-data. После регулярного сезона лиги делятся на группы.
+  // extra: файл football-data с другими столбцами и всеми сезонами сразу
+  { name: 'Austrian Bundesliga', file: 'Austria.csv', calendar: 'austria/master/2026-27/1-bundesliga.txt', footballData: 'AUT', extra: true, tz: 'Europe/Vienna', secondary: true, growing: true },
+  { name: 'Swiss Super League', file: 'Switzerland.csv', calendar: 'europe/master/switzerland/2026-27_ch1.txt', footballData: 'SWZ', extra: true, tz: 'Europe/Zurich', secondary: true, growing: true },
+  // Греция: день в календаре верный, а время часто переносят на более раннее (8 из 54 матчей осенью 2026).
+  // timeUnreliable: время не показываем, прогнозы закрываются в 12:00 дня матча
+  { name: 'Super League Greece', file: 'Greece.csv', calendar: 'europe/master/greece/2026-27_gr1.txt', footballData: 'G1', tz: 'Europe/Athens', secondary: true, growing: true, timeUnreliable: true },
 ];
 
 const HEADER = 'home,away,date,league,round,isStarted,id,isCompleted,homeScore,awayScore,actualScore,actualHomeScore,actualAwayScore';
@@ -128,6 +139,43 @@ function domesticTeams(dir) {
   return [...teams];
 }
 
+// Календарь лиги в виде строк fixturedownload
+async function loadFeed(league) {
+  if (!league.calendar) return JSON.parse(await fetchText(`https://fixturedownload.com/feed/json/${league.feed}-${SEASON}`));
+
+  const text = await fetchText(`${OPENFOOTBALL_BASE}/${league.calendar}`);
+  const matches = parseOpenfootball(text, SEASON);
+  const declared = declaredMatches(text);
+  if (declared !== null && matches.length !== declared) {
+    throw new Error(`календарь: разобрано ${matches.length} матчей из ${declared}, файл не тронут`);
+  }
+  return matches.map((m, i) => {
+    const [year, month, day] = m.date.split('-').map(Number);
+    // Без времени — полдень: сама дата от этого не сдвинется, а в CSV пойдёт TBD
+    const kickoff = kickoffTime(`${day} ${MONTHS[month - 1]} ${year} ${m.time || '12:00'}`, league.name);
+    return {
+      MatchNumber: i + 1,
+      RoundNumber: m.round,
+      DateUtc: kickoff.toISOString().slice(0, 19).replace('T', ' ') + 'Z',
+      HomeTeam: m.home,
+      AwayTeam: m.away,
+      HomeTeamScore: m.homeScore,
+      AwayTeamScore: m.awayScore,
+      timeTbd: m.time === null || Boolean(league.timeUnreliable),
+    };
+  });
+}
+
+// Счета из football-data в одном виде для обычных и «дополнительных» лиг
+async function loadFootballData(league) {
+  if (!league.footballData) return [];
+  if (league.extra) {
+    return normalizeExtraRows(parseCsv(await fetchText(`https://www.football-data.co.uk/new/${league.footballData}.csv`)), SEASON);
+  }
+  const season = `${String(SEASON).slice(2)}${String(SEASON + 1).slice(2)}`;
+  return parseCsv(await fetchText(`https://www.football-data.co.uk/mmz4281/${season}/${league.footballData}.csv`));
+}
+
 // ============ ОДНА ЛИГА ============
 
 // Возвращает { league, filePath, content, changed, report }. Файлы не пишет.
@@ -141,10 +189,8 @@ async function syncLeague(league, now, { force = false, dir = __dirname } = {}) 
   const csvTeams = [...new Set(oldRows.flatMap(r => [r.home, r.away]))];
   const toCsvTeam = makeTeamResolver(csvTeams);
 
-  const feed = JSON.parse(await fetchText(`https://fixturedownload.com/feed/json/${league.feed}-${SEASON}`));
-  const fdRows = league.footballData
-    ? parseCsv(await fetchText(`https://www.football-data.co.uk/mmz4281/${String(SEASON).slice(2)}${String(SEASON + 1).slice(2)}/${league.footballData}.csv`))
-    : [];
+  const feed = await loadFeed(league);
+  const fdRows = await loadFootballData(league);
 
   // Защита от битого ответа. Чемпионат: число матчей в сезоне не меняется.
   // Еврокубок: матчей может стать больше (плей-офф), но не меньше
@@ -198,7 +244,7 @@ async function syncLeague(league, now, { force = false, dir = __dirname } = {}) 
     const local = localParts(kickoff, league.tz);
     const localTime = `${local.hour}:${local.minute}`;
 
-    const isTbd = f.DateUtc.slice(11, 16) === '00:00' || localTime === '00:00';
+    const isTbd = f.timeTbd ?? (f.DateUtc.slice(11, 16) === '00:00' || localTime === '00:00');
     if (isTbd) report.tbd++;
     const date = formatDate(local, isTbd ? TBD_MARK : localTime);
     const finishedAfter = league.competition ? COMPETITION_FINISHED_AFTER_MIN : FINISHED_AFTER_MIN;

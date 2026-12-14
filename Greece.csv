@@ -1,0 +1,183 @@
+﻿home,away,date,league,round,isStarted,id,isCompleted,homeScore,awayScore,actualScore,actualHomeScore,actualAwayScore
+Kalamata,Aris Thessaloniki,Sat 22 Aug 2026 TBD,Super League Greece,Round 1,true,1,true,2,3,2:3,2,3
+AEK,Iraklis 1908,Sat 22 Aug 2026 TBD,Super League Greece,Round 1,true,2,true,4,0,4:0,4,0
+Olympiakos Piraeus,Atromitos,Sat 22 Aug 2026 TBD,Super League Greece,Round 1,true,3,true,1,0,1:0,1,0
+OFI,Volos,Sun 23 Aug 2026 TBD,Super League Greece,Round 1,true,4,true,2,0,2:0,2,0
+PAOK,Levadiakos,Sun 23 Aug 2026 TBD,Super League Greece,Round 1,true,5,true,4,0,4:0,4,0
+Panetolikos,Asteras Tripolis,Sun 23 Aug 2026 TBD,Super League Greece,Round 1,true,6,true,3,1,3:1,3,1
+Panathinaikos,Kifisia,Thu 10 Sep 2026 TBD,Super League Greece,Round 1,true,7,true,3,1,3:1,3,1
+Volos,Iraklis 1908,Sat 29 Aug 2026 TBD,Super League Greece,Round 2,true,8,true,1,1,1:1,1,1
+Panetolikos,Kalamata,Sat 29 Aug 2026 TBD,Super League Greece,Round 2,true,9,true,2,0,2:0,2,0
+Aris Thessaloniki,OFI,Sun 30 Aug 2026 TBD,Super League Greece,Round 2,true,10,true,2,1,2:1,2,1
+Atromitos,PAOK,Sun 30 Aug 2026 TBD,Super League Greece,Round 2,true,11,true,1,2,1:2,1,2
+Kifisia,AEK,Sun 30 Aug 2026 TBD,Super League Greece,Round 2,true,12,true,1,1,1:1,1,1
+Asteras Tripolis,Olympiakos Piraeus,Sun 30 Aug 2026 TBD,Super League Greece,Round 2,true,13,true,0,1,0:1,0,1
+Levadiakos,Panathinaikos,Mon 31 Aug 2026 TBD,Super League Greece,Round 2,true,14,true,0,2,0:2,0,2
+Volos,Olympiakos Piraeus,Sat 05 Sep 2026 TBD,Super League Greece,Round 3,true,15,true,1,1,1:1,1,1
+AEK,Aris Thessaloniki,Sat 05 Sep 2026 TBD,Super League Greece,Round 3,true,16,true,5,0,5:0,5,0
+Atromitos,Kalamata,Sun 06 Sep 2026 TBD,Super League Greece,Round 3,true,17,true,1,1,1:1,1,1
+OFI,Kifisia,Sun 06 Sep 2026 TBD,Super League Greece,Round 3,true,18,true,2,0,2:0,2,0
+Levadiakos,Panetolikos,Sun 06 Sep 2026 TBD,Super League Greece,Round 3,true,19,true,0,2,0:2,0,2
+Panathinaikos,PAOK,Sun 06 Sep 2026 TBD,Super League Greece,Round 3,true,20,true,3,1,3:1,3,1
+Asteras Tripolis,Iraklis 1908,Mon 07 Sep 2026 TBD,Super League Greece,Round 3,true,21,true,0,2,0:2,0,2
+Olympiakos Piraeus,OFI,Sat 12 Sep 2026 TBD,Super League Greece,Round 4,true,22,true,0,1,0:1,0,1
+Iraklis 1908,Atromitos,Sat 12 Sep 2026 TBD,Super League Greece,Round 4,true,23,true,1,1,1:1,1,1
+Kalamata,Volos,Sun 13 Sep 2026 TBD,Super League Greece,Round 4,true,24,true,3,1,3:1,3,1
+Asteras Tripolis,AEK,Sun 13 Sep 2026 TBD,Super League Greece,Round 4,true,25,true,1,1,1:1,1,1
+PAOK,Aris Thessaloniki,Sun 13 Sep 2026 TBD,Super League Greece,Round 4,true,26,true,2,0,2:0,2,0
+Kifisia,Levadiakos,Sun 13 Sep 2026 TBD,Super League Greece,Round 4,true,27,true,0,0,0:0,0,0
+Panathinaikos,Panetolikos,Sun 13 Sep 2026 TBD,Super League Greece,Round 4,true,28,true,3,0,3:0,3,0
+Atromitos,Kifisia,Sat 19 Sep 2026 TBD,Super League Greece,Round 5,true,29,true,1,2,1:2,1,2
+Aris Thessaloniki,Iraklis 1908,Sat 19 Sep 2026 TBD,Super League Greece,Round 5,true,30,true,0,0,0:0,0,0
+Levadiakos,Olympiakos Piraeus,Sun 20 Sep 2026 TBD,Super League Greece,Round 5,true,31,true,0,1,0:1,0,1
+Volos,AEK,Sun 20 Sep 2026 TBD,Super League Greece,Round 5,true,32,true,1,2,1:2,1,2
+OFI,Asteras Tripolis,Sun 20 Sep 2026 TBD,Super League Greece,Round 5,true,33,true,2,2,2:2,2,2
+Kalamata,Panathinaikos,Sun 20 Sep 2026 TBD,Super League Greece,Round 5,true,34,true,0,1,0:1,0,1
+Panetolikos,PAOK,Sun 20 Sep 2026 TBD,Super League Greece,Round 5,true,35,true,1,3,1:3,1,3
+Asteras Tripolis,Atromitos,Sat 10 Oct 2026 TBD,Super League Greece,Round 6,true,36,true,2,1,2:1,2,1
+AEK,OFI,Sat 10 Oct 2026 TBD,Super League Greece,Round 6,true,37,true,3,0,3:0,3,0
+Iraklis 1908,Levadiakos,Sun 11 Oct 2026 TBD,Super League Greece,Round 6,true,38,true,2,0,2:0,2,0
+Kifisia,Panetolikos,Sun 11 Oct 2026 TBD,Super League Greece,Round 6,true,39,true,2,0,2:0,2,0
+Aris Thessaloniki,Volos,Sun 11 Oct 2026 TBD,Super League Greece,Round 6,true,40,true,3,2,3:2,3,2
+Olympiakos Piraeus,Panathinaikos,Sun 11 Oct 2026 TBD,Super League Greece,Round 6,true,41,true,1,0,1:0,1,0
+PAOK,Kalamata,Mon 12 Oct 2026 TBD,Super League Greece,Round 6,true,42,true,1,3,1:3,1,3
+Levadiakos,Volos,Sat 17 Oct 2026 TBD,Super League Greece,Round 7,true,43,true,0,0,0:0,0,0
+Atromitos,AEK,Sat 17 Oct 2026 TBD,Super League Greece,Round 7
+Kalamata,OFI,Sun 18 Oct 2026 TBD,Super League Greece,Round 7,true,45,true,4,3,4:3,4,3
+Panetolikos,Olympiakos Piraeus,Sun 18 Oct 2026 TBD,Super League Greece,Round 7,true,46,true,0,2,0:2,0,2
+Panathinaikos,Asteras Tripolis,Sun 18 Oct 2026 TBD,Super League Greece,Round 7,true,47,true,5,1,5:1,5,1
+Kifisia,Aris Thessaloniki,Sun 18 Oct 2026 TBD,Super League Greece,Round 7,true,48,true,1,2,1:2,1,2
+PAOK,Iraklis 1908,Sun 18 Oct 2026 TBD,Super League Greece,Round 7,true,49,true,2,1,2:1,2,1
+Iraklis 1908,Kifisia,Sat 24 Oct 2026 TBD,Super League Greece,Round 8,true,50,true,2,3,2:3,2,3
+Asteras Tripolis,Levadiakos,Sat 24 Oct 2026 TBD,Super League Greece,Round 8,true,51,true,0,0,0:0,0,0
+AEK,Panetolikos,Sat 24 Oct 2026 TBD,Super League Greece,Round 8,true,52,true,5,0,5:0,5,0
+Olympiakos Piraeus,Kalamata,Sun 25 Oct 2026 TBD,Super League Greece,Round 8,true,53,true,5,0,5:0,5,0
+Volos,Panathinaikos,Sun 25 Oct 2026 TBD,Super League Greece,Round 8,true,54,true,0,1,0:1,0,1
+Aris Thessaloniki,Atromitos,Sun 25 Oct 2026 TBD,Super League Greece,Round 8,true,55,true,3,1,3:1,3,1
+OFI,PAOK,Sun 25 Oct 2026 TBD,Super League Greece,Round 8,true,56,true,2,1,2:1,2,1
+Kifisia,Olympiakos Piraeus,Sat 31 Oct 2026 TBD,Super League Greece,Round 9,true,57,true,2,3,2:3,2,3
+Levadiakos,Aris Thessaloniki,Sun 01 Nov 2026 TBD,Super League Greece,Round 9,true,58,true,3,0,3:0,3,0
+Panetolikos,OFI,Sun 01 Nov 2026 TBD,Super League Greece,Round 9,true,59,true,0,1,0:1,0,1
+PAOK,Asteras Tripolis,Sun 01 Nov 2026 TBD,Super League Greece,Round 9,true,60,true,2,1,2:1,2,1
+Panathinaikos,AEK,Sun 01 Nov 2026 TBD,Super League Greece,Round 9,true,61,true,2,0,2:0,2,0
+Atromitos,Volos,Mon 02 Nov 2026 TBD,Super League Greece,Round 9,true,62,true,3,0,3:0,3,0
+Kalamata,Iraklis 1908,Mon 02 Nov 2026 TBD,Super League Greece,Round 9,true,63,true,1,1,1:1,1,1
+Volos,Kifisia,Sat 07 Nov 2026 TBD,Super League Greece,Round 10,true,64,true,1,3,1:3,1,3
+Aris Thessaloniki,Panetolikos,Sat 07 Nov 2026 TBD,Super League Greece,Round 10,true,65,true,3,0,3:0,3,0
+Asteras Tripolis,Kalamata,Sun 08 Nov 2026 TBD,Super League Greece,Round 10,true,66,true,1,1,1:1,1,1
+AEK,Levadiakos,Sun 08 Nov 2026 TBD,Super League Greece,Round 10,true,67,true,2,1,2:1,2,1
+OFI,Atromitos,Sun 08 Nov 2026 TBD,Super League Greece,Round 10,true,68,true,0,0,0:0,0,0
+Iraklis 1908,Panathinaikos,Sun 08 Nov 2026 TBD,Super League Greece,Round 10,true,69,true,1,2,1:2,1,2
+Olympiakos Piraeus,PAOK,Sun 08 Nov 2026 TBD,Super League Greece,Round 10,true,70,true,1,1,1:1,1,1
+Kalamata,AEK,Sat 21 Nov 2026 TBD,Super League Greece,Round 11,true,71,true,0,1,0:1,0,1
+Levadiakos,Atromitos,Sun 22 Nov 2026 TBD,Super League Greece,Round 11,true,72,true,1,1,1:1,1,1
+Panetolikos,Volos,Sun 22 Nov 2026 TBD,Super League Greece,Round 11,true,73,true,1,0,1:0,1,0
+Panathinaikos,OFI,Sun 22 Nov 2026 TBD,Super League Greece,Round 11,true,74,true,2,0,2:0,2,0
+Olympiakos Piraeus,Iraklis 1908,Sun 22 Nov 2026 TBD,Super League Greece,Round 11,true,75,true,6,2,6:2,6,2
+PAOK,Kifisia,Sun 22 Nov 2026 TBD,Super League Greece,Round 11,true,76,true,4,0,4:0,4,0
+Asteras Tripolis,Aris Thessaloniki,Mon 23 Nov 2026 TBD,Super League Greece,Round 11,true,77,true,0,1,0:1,0,1
+Volos,Asteras Tripolis,Sat 28 Nov 2026 TBD,Super League Greece,Round 12,true,78,true,0,0,0:0,0,0
+Kifisia,Kalamata,Sat 28 Nov 2026 TBD,Super League Greece,Round 12,true,79,true,2,2,2:2,2,2
+Iraklis 1908,Panetolikos,Sat 28 Nov 2026 TBD,Super League Greece,Round 12,true,80,true,3,0,3:0,3,0
+Atromitos,Panathinaikos,Sun 29 Nov 2026 TBD,Super League Greece,Round 12,true,81,true,0,4,0:4,0,4
+OFI,Levadiakos,Sun 29 Nov 2026 TBD,Super League Greece,Round 12,true,82,true,1,0,1:0,1,0
+Aris Thessaloniki,Olympiakos Piraeus,Sun 29 Nov 2026 TBD,Super League Greece,Round 12,true,83,true,0,2,0:2,0,2
+AEK,PAOK,Sun 29 Nov 2026 TBD,Super League Greece,Round 12,true,84,true,3,2,3:2,3,2
+Olympiakos Piraeus,AEK,Sat 05 Dec 2026 TBD,Super League Greece,Round 13
+Kalamata,Levadiakos,Sun 06 Dec 2026 TBD,Super League Greece,Round 13,true,86,true,3,1,3:1,3,1
+Asteras Tripolis,Kifisia,Sun 06 Dec 2026 TBD,Super League Greece,Round 13,true,87,true,1,4,1:4,1,4
+Panathinaikos,Aris Thessaloniki,Sun 06 Dec 2026 TBD,Super League Greece,Round 13,true,88,true,2,0,2:0,2,0
+PAOK,Volos,Sun 06 Dec 2026 TBD,Super League Greece,Round 13,true,89,true,2,0,2:0,2,0
+OFI,Iraklis 1908,Sun 06 Dec 2026 TBD,Super League Greece,Round 13,true,90,true,2,0,2:0,2,0
+Panetolikos,Atromitos,Mon 07 Dec 2026 TBD,Super League Greece,Round 13,true,91,true,2,1,2:1,2,1
+Kalamata,Panetolikos,Sat 12 Dec 2026 TBD,Super League Greece,Round 14
+Levadiakos,Asteras Tripolis,Sat 12 Dec 2026 TBD,Super League Greece,Round 14
+Iraklis 1908,Aris Thessaloniki,Sat 12 Dec 2026 TBD,Super League Greece,Round 14
+Atromitos,Olympiakos Piraeus,Sun 13 Dec 2026 TBD,Super League Greece,Round 14
+AEK,Volos,Sun 13 Dec 2026 TBD,Super League Greece,Round 14
+PAOK,Panathinaikos,Sun 13 Dec 2026 TBD,Super League Greece,Round 14
+Kifisia,OFI,Mon 14 Dec 2026 TBD,Super League Greece,Round 14
+Volos,Levadiakos,Sat 19 Dec 2026 TBD,Super League Greece,Round 15
+Asteras Tripolis,PAOK,Sat 19 Dec 2026 TBD,Super League Greece,Round 15
+Kifisia,Atromitos,Sat 19 Dec 2026 TBD,Super League Greece,Round 15
+Olympiakos Piraeus,Panetolikos,Sun 20 Dec 2026 TBD,Super League Greece,Round 15
+Panathinaikos,Iraklis 1908,Sun 20 Dec 2026 TBD,Super League Greece,Round 15
+OFI,Kalamata,Sun 20 Dec 2026 TBD,Super League Greece,Round 15
+Aris Thessaloniki,AEK,Sun 20 Dec 2026 TBD,Super League Greece,Round 15
+Levadiakos,OFI,Sat 09 Jan 2027 TBD,Super League Greece,Round 16
+AEK,Atromitos,Sat 09 Jan 2027 TBD,Super League Greece,Round 16
+Kalamata,Olympiakos Piraeus,Sat 09 Jan 2027 TBD,Super League Greece,Round 16
+Iraklis 1908,Volos,Sat 09 Jan 2027 TBD,Super League Greece,Round 16
+Asteras Tripolis,Panathinaikos,Sun 10 Jan 2027 TBD,Super League Greece,Round 16
+Aris Thessaloniki,PAOK,Sun 10 Jan 2027 TBD,Super League Greece,Round 16
+Panetolikos,Kifisia,Sun 10 Jan 2027 TBD,Super League Greece,Round 16
+OFI,Panathinaikos,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+AEK,Kalamata,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+Volos,Aris Thessaloniki,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+PAOK,Olympiakos Piraeus,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+Atromitos,Panetolikos,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+Kifisia,Asteras Tripolis,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+Levadiakos,Iraklis 1908,Sat 16 Jan 2027 TBD,Super League Greece,Round 17
+Volos,OFI,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Panathinaikos,Atromitos,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Kalamata,Asteras Tripolis,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Panetolikos,AEK,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Aris Thessaloniki,Kifisia,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Olympiakos Piraeus,Levadiakos,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Iraklis 1908,PAOK,Sat 23 Jan 2027 TBD,Super League Greece,Round 18
+Panathinaikos,Olympiakos Piraeus,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+Iraklis 1908,Asteras Tripolis,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+Atromitos,Aris Thessaloniki,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+Levadiakos,Kalamata,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+Kifisia,Volos,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+PAOK,Panetolikos,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+OFI,AEK,Sat 30 Jan 2027 TBD,Super League Greece,Round 19
+Panetolikos,Levadiakos,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+Aris Thessaloniki,Panathinaikos,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+Volos,Atromitos,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+Iraklis 1908,OFI,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+Olympiakos Piraeus,Asteras Tripolis,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+AEK,Kifisia,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+Kalamata,PAOK,Sat 06 Feb 2027 TBD,Super League Greece,Round 20
+Olympiakos Piraeus,Volos,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+OFI,Aris Thessaloniki,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+Atromitos,Iraklis 1908,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+Levadiakos,Kifisia,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+Panathinaikos,Kalamata,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+PAOK,AEK,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+Asteras Tripolis,Panetolikos,Sat 13 Feb 2027 TBD,Super League Greece,Round 21
+Atromitos,OFI,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+Panetolikos,Panathinaikos,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+Aris Thessaloniki,Levadiakos,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+Volos,Kalamata,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+Kifisia,PAOK,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+AEK,Asteras Tripolis,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+Iraklis 1908,Olympiakos Piraeus,Sat 20 Feb 2027 TBD,Super League Greece,Round 22
+Panetolikos,Iraklis 1908,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+Panathinaikos,Volos,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+Olympiakos Piraeus,Aris Thessaloniki,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+Kalamata,Kifisia,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+Levadiakos,AEK,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+Asteras Tripolis,OFI,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+PAOK,Atromitos,Sat 27 Feb 2027 TBD,Super League Greece,Round 23
+OFI,Panetolikos,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+Iraklis 1908,Kalamata,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+Kifisia,Panathinaikos,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+Aris Thessaloniki,Asteras Tripolis,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+Atromitos,Levadiakos,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+Volos,PAOK,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+AEK,Olympiakos Piraeus,Sat 06 Mar 2027 TBD,Super League Greece,Round 24
+PAOK,OFI,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Olympiakos Piraeus,Kifisia,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Kalamata,Atromitos,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Iraklis 1908,AEK,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Asteras Tripolis,Volos,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Panathinaikos,Levadiakos,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Panetolikos,Aris Thessaloniki,Sat 13 Mar 2027 TBD,Super League Greece,Round 25
+Levadiakos,PAOK,Sat 20 Mar 2027 TBD,Super League Greece,Round 26
+Volos,Panetolikos,Sat 20 Mar 2027 TBD,Super League Greece,Round 26
+Kifisia,Iraklis 1908,Sat 20 Mar 2027 TBD,Super League Greece,Round 26
+Atromitos,Asteras Tripolis,Sat 20 Mar 2027 TBD,Super League Greece,Round 26
+OFI,Olympiakos Piraeus,Sat 20 Mar 2027 TBD,Super League Greece,Round 26
+Aris Thessaloniki,Kalamata,Sat 20 Mar 2027 TBD,Super League Greece,Round 26
+AEK,Panathinaikos,Sat 20 Mar 2027 TBD,Super League Greece,Round 26

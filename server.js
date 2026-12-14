@@ -264,6 +264,11 @@ const LEAGUES = [
   { slug: 'superlig', name: 'Süper Lig', file: 'SuperLig.csv' },
   { slug: 'scottishprem', name: 'Scottish Premiership', file: 'ScottishPremiership.csv' },
   { slug: 'nationsleague', name: 'Nations League', file: 'NationsLeague.csv' },
+  { slug: 'ligue2', name: 'Ligue 2', file: 'Ligue2.csv' },
+  { slug: 'austria', name: 'Austrian Bundesliga', file: 'Austria.csv' },
+  { slug: 'switzerland', name: 'Swiss Super League', file: 'Switzerland.csv' },
+  { slug: 'greece', name: 'Super League Greece', file: 'Greece.csv' },
+  { slug: 'aleague', name: 'A-League Men', file: 'ALeague.csv' },
 ];
 
 for (const league of LEAGUES) {

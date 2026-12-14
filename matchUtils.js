@@ -45,6 +45,14 @@ const TEAM_ALIASES = {
   'istanbul basaksehir': ['Buyuksehyr'],
   goztepe: ['Goztep'],
   'heart of midlothian': ['Hearts'],
+  // Лига 2, Австрия, Швейцария, Греция (football-data.co.uk)
+  'as saint etienne': ['St Etienne'],
+  'stade lavallois mfc': ['Laval'],
+  'austria wien': ['Austria Vienna'],
+  'austria lustenau': ['A. Lustenau'],
+  'rapid wien': ['SK Rapid'],
+  'fc sankt gallen': ['St. Gallen'],
+  levadiakos: ['Levadeiakos'],
 };
 
 function normalizeTeam(name) {
@@ -99,6 +107,11 @@ const COMPETITION_CODES = {
   'Nations League': 'NL',
   // В шотландской премьер-лиге за 33 тура пара встречается трижды, так что "хозяева — гости" повторяется: нужен тур
   'Scottish Premiership': 'SPFL',
+  // В этих лигах пары тоже повторяются: после регулярного сезона или в самом сезоне (Австралия)
+  'A-League Men': 'ALM',
+  'Austrian Bundesliga': 'AUT',
+  'Swiss Super League': 'SUI',
+  'Super League Greece': 'GRE',
 };
 
 // Национальный чемпионат: пара "хозяева — гости" встречается один раз за сезон, поэтому дата в ID не нужна.
@@ -141,6 +154,11 @@ const LEAGUE_TIMEZONES = {
   'Süper Lig': 'Europe/Istanbul',
   'Scottish Premiership': 'Europe/London',
   'Nations League': 'Europe/Paris',
+  'Ligue 2': 'Europe/Paris',
+  'A-League Men': 'Australia/Sydney',
+  'Austrian Bundesliga': 'Europe/Vienna',
+  'Swiss Super League': 'Europe/Zurich',
+  'Super League Greece': 'Europe/Athens',
   // Время матчей еврокубков в CSV записано по центральноевропейскому времени, как в расписании УЕФА
   'Champions League': 'Europe/Paris',
   'Europa League': 'Europe/Paris',
@@ -212,7 +230,7 @@ function postponedMatches(matches, leagueName, now = new Date()) {
   }
   return new Set(matches.filter(m => {
     const kickoff = kickoffs.get(m);
-    if (m.isCompleted || !kickoff || isTimeTbd(m.date)) return false;
+    if (m.isCompleted || !kickoff) return false;
     return now - kickoff > POSTPONED_AFTER_MS && lastPlayed > kickoff.getTime();
   }));
 }
