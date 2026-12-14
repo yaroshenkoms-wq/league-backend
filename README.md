@@ -64,7 +64,8 @@ ID матча чемпионата — `хозяева_гости` (наприм
 
 ## Новые возможности API
 
-- **Живой счёт** (`liveScores.js`): ESPN scoreboard, опрос раз в 2 минуты, только лиги с матчем в окне `[сейчас-3ч, сейчас+5мин]`. Поле `live: {home, away, minute, status: in|ht|ft}` в `GET /api/matches/:slug`. На очки не влияет. `LIVE_ENABLED=false` отключает. Ошибки ESPN — максимум одно предупреждение в час на лигу.
+- **Живой счёт** (`liveScores.js`): OpenLigaDB (бесплатно, без ключа, ODbL 1.0 — источник нужно указывать в приложении). Лиги: Bundesliga, Champions League, Europa League, Conference League. ESPN отвечает нашему серверу 403 и не используется. Опрос раз в 2 минуты, только туры с матчем в окне `[сейчас-3ч, сейчас+5мин]`, после ошибки — реже (до часа). Поле `live: {home, away, minute, status: in|ft}` в `GET /api/matches/:slug`; минуту источник не даёт. На очки не влияет. `LIVE_ENABLED=false` отключает.
+- **Перенесённые матчи** (`postponedMatches` в `matchUtils.js`): больше 72 часов без счёта, а более поздние матчи лиги уже сыграны — поле `postponed: true`. Прогнозы закрыты, пока в календаре не появится новая дата; потом открываются сами.
 - **Джокер**: `POST /api/predictions/joker {matchId, on}` — очки за матч ×2; один на лигу и тур. Ошибки: `no_prediction` (404), `match_started`, `joker_used` (400). Прогнозы хранят `round` и `joker`.
 - **Статистика матча**: `GET /api/matches/insights/:matchId` (без входа, кеш 60 с): до начала только `total`, после — `outcomes` (%) и `topScores`.
 - **Лиги друзей**: `scoring {exact, diff, outcome}` (по умолчанию 3/2/1) в `POST /api/groups` и `PUT /api/groups/:id/scoring` (владелец); `GET /api/groups/:id/match/:matchId` — прогнозы друзей (после начала матча).

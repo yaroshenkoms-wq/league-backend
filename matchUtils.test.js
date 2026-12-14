@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { teamMatchScore, makeTeamResolver, kickoffTime, isTimeTbd, hasStarted, makeMatchId } = require('./matchUtils');
+const { teamMatchScore, makeTeamResolver, kickoffTime, isTimeTbd, hasStarted, makeMatchId, postponedMatches } = require('./matchUtils');
 
 test('названия из CSV сопоставляются с названиями API-Football', () => {
   const pairs = [
@@ -157,4 +157,20 @@ test('новые лиги: ID матча и часовой пояс', () => {
 test('названия с буквами без разложения (ø, æ, ß) совпадают с написанием без них', () => {
   assert.strictEqual(teamMatchScore('Bodø/Glimt', 'Bodo/Glimt'), 2);
   assert.strictEqual(teamMatchScore('Brøndby', 'Brondby'), 2);
+});
+
+test('перенесённый матч: трое суток без счёта, а более поздние матчи уже сыграны; новая дата снова открывает прогнозы', () => {
+  const now = new Date('2026-12-14T18:00:00Z');
+  const row = (home, date, isCompleted) => ({ home, away: 'X', league: 'Eredivisie', date, isCompleted, isStarted: isCompleted });
+  const moved = row('ADO Den Haag', 'Sun 06 Dec 2026 16:45', false);
+  const later = row('Ajax', 'Sun 13 Dec 2026 20:00', true);
+  const fresh = row('AZ', 'Sat 12 Dec 2026 20:00', false); // меньше трёх суток — источник мог отстать
+  assert.deepStrictEqual([...postponedMatches([moved, later, fresh], 'Eredivisie', now)], [moved]);
+  assert.strictEqual(postponedMatches([moved, fresh], 'Eredivisie', now).size, 0, 'источник отстал целиком');
+  assert.strictEqual(hasStarted(moved, now), true, 'прогнозы закрыты');
+
+  const rescheduled = { ...moved, date: 'Wed 20 Jan 2027 20:00' };
+  assert.strictEqual(postponedMatches([rescheduled, later], 'Eredivisie', now).size, 0);
+  assert.strictEqual(hasStarted(rescheduled, now), false, 'прогнозы снова открыты');
+  assert.strictEqual(makeMatchId(rescheduled), makeMatchId(moved), 'прогнозы игроков сохраняются');
 });

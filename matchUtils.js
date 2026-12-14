@@ -196,7 +196,29 @@ function hasStarted(match, now = new Date()) {
   return kickoff !== null && now >= kickoff;
 }
 
+// Через столько после начала матч без счёта считаем перенесённым. Источники иногда отстают больше чем на сутки,
+// football-data обновляется два раза в неделю, поэтому раньше трёх суток не решаем
+const POSTPONED_AFTER_MS = 72 * 60 * 60 * 1000;
+
+// Матчи лиги, которые не состоялись в свой день: срок давно прошёл, счёта нет, а более поздние матчи уже со счётом
+// (иначе это просто отстал источник). Прогнозы на них закрыты; когда в календаре появится новая дата, матч
+// перестаёт быть начавшимся и прогнозы открываются сами. Возвращает Set из самих объектов матчей.
+function postponedMatches(matches, leagueName, now = new Date()) {
+  const kickoffs = new Map(matches.map(m => [m, kickoffTime(m.date, leagueName)]));
+  let lastPlayed = -Infinity;
+  for (const m of matches) {
+    const kickoff = kickoffs.get(m);
+    if (m.isCompleted && kickoff) lastPlayed = Math.max(lastPlayed, kickoff.getTime());
+  }
+  return new Set(matches.filter(m => {
+    const kickoff = kickoffs.get(m);
+    if (m.isCompleted || !kickoff || isTimeTbd(m.date)) return false;
+    return now - kickoff > POSTPONED_AFTER_MS && lastPlayed > kickoff.getTime();
+  }));
+}
+
 module.exports = {
+  postponedMatches,
   normalizeTeam,
   teamMatchScore,
   makeMatchId,

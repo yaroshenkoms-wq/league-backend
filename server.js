@@ -7,7 +7,7 @@ const cron = require('node-cron');
 const admin = require('firebase-admin');
 const crypto = require('crypto');
 const rateLimit = require('express-rate-limit');
-const { makeMatchId, hasStarted, kickoffTime, isTimeTbd } = require('./matchUtils');
+const { makeMatchId, hasStarted, kickoffTime, isTimeTbd, postponedMatches } = require('./matchUtils');
 const { syncAll } = require('./syncSchedule');
 const { registerGroupRoutes, leaveAllGroups } = require('./groups');
 const { scorePrediction, roundNumber } = require('./scoring');
@@ -332,7 +332,7 @@ function getResultsFromCSV(matches) {
 
 // ============ ЖИВОЙ СЧЁТ ============
 
-// Показ в приложении (ESPN), на очки не влияет. LIVE_ENABLED=false отключает опрос
+// Показ в приложении (OpenLigaDB), на очки не влияет. LIVE_ENABLED=false отключает опрос
 const LIVE_ENABLED = process.env.LIVE_ENABLED !== 'false';
 const liveScores = createLiveScores({
   // Матчи без назначенного времени (TBD) пропускаем: их "начало" — условный момент закрытия прогнозов
@@ -344,6 +344,7 @@ const liveScores = createLiveScores({
         matchId: makeMatchId({ ...match, league: league.name }),
         home: match.home,
         away: match.away,
+        round: roundNumber(match.round),
         kickoffMs: kickoff ? kickoff.getTime() : null,
       };
     }),
@@ -355,6 +356,7 @@ const liveScores = createLiveScores({
 // ============ СТАТУС МАТЧЕЙ ДЛЯ КЛИЕНТА ============
 
 function withStatuses(matches, leagueName) {
+  const postponed = postponedMatches(matches, leagueName);
   return matches.map(match => {
     const hasResult = match.isCompleted && match.actualHomeScore !== null && match.actualAwayScore !== null;
 
@@ -374,6 +376,7 @@ function withStatuses(matches, leagueName) {
       // Готовый ID матча: приложение не собирает его само (в еврокубках он включает турнир и тур)
       matchId,
       ...(live ? { live } : {}),
+      ...(postponed.has(match) ? { postponed: true } : {}),
       homeScore,
       awayScore,
       kickoff: kickoff ? kickoff.toISOString() : null,
@@ -1353,7 +1356,7 @@ app.listen(PORT, process.env.HOST, () => {
     ? '  - Синхронизация календаря и результатов: каждые 30 минут'
     : '  - Синхронизация календаря и результатов: отключена (SYNC_ENABLED=false)');
   console.log(LIVE_ENABLED
-    ? '  - Живой счёт (ESPN): каждые 2 минуты, только лиги с матчем в ближайшем окне'
+    ? '  - Живой счёт (OpenLigaDB): каждые 2 минуты, только лиги с матчем в ближайшем окне'
     : '  - Живой счёт: отключён (LIVE_ENABLED=false)');
   console.log('  - CSV перечитываются при изменении файлов');
   console.log('');
