@@ -6,3 +6,4 @@ csv_backup/
 serviceAccountKey.json
 .DS_Store
 *.log
+.worktrees/
