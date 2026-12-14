@@ -13,6 +13,8 @@ const { registerGroupRoutes, leaveAllGroups } = require('./groups');
 const { scorePrediction, roundNumber } = require('./scoring');
 const { createLiveScores, fetchJsonWithTimeout } = require('./liveScores');
 const { computeInsights } = require('./insights');
+const { registerGrowthRoutes, deleteGrowthData } = require('./growth');
+const growthLogic = require('./growthLogic');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -436,6 +438,7 @@ async function checkFinishedMatches({ full = false } = {}) {
     }
 
     if (full) scannedMatchIds.clear();
+    const matchIndex = growthLogic.createMatchIndex(LEAGUES);
     const newMatchIds = Object.keys(results).filter(id => !scannedMatchIds.has(id));
     
     if (newMatchIds.length === 0) {
@@ -491,9 +494,10 @@ async function checkFinishedMatches({ full = false } = {}) {
           processedAt: admin.firestore.FieldValue.serverTimestamp()
         }, { lastUpdateTime: doc.updateTime });
 
-        const totals = userTotals[data.userId] || (userTotals[data.userId] = { points: 0, byLeague: {} });
+        const totals = userTotals[data.userId] || (userTotals[data.userId] = { points: 0, byLeague: {}, growth: growthLogic.emptyTotals() });
         totals.points += points;
         if (data.league) totals.byLeague[data.league] = (totals.byLeague[data.league] || 0) + points;
+        growthLogic.addContribution(totals.growth, data, points, matchIndex);
       }
 
       // set + merge, а не update: если документа пользователя нет, один прогноз не блокирует остальные
@@ -505,6 +509,8 @@ async function checkFinishedMatches({ full = false } = {}) {
             Object.entries(totals.byLeague).map(([league, points]) => [league, admin.firestore.FieldValue.increment(points)])
           );
         }
+        // Очки сезона и публичных лиг (отдельно от бонуса за друзей, его пересчёт не трогает)
+        Object.assign(update, growthLogic.incrementFields(totals.growth, n => admin.firestore.FieldValue.increment(n)));
         batch.set(db.collection('users').doc(userId), update, { merge: true });
       }
 
@@ -792,6 +798,8 @@ app.post('/api/predictions/batch', requireAuth, predictionLimiter, async (req, r
 // Очки по лигам считаются на месте (pointsByLeague в профиле) после разового пересчёта /api/recalculate?apply=1.
 // Пока пересчёта не было, рейтинг лиги считается по прогнозам, как раньше: это верно, но читает все прогнозы лиги.
 const LEAGUE_TOTALS_VERSION = 1;
+// Очки сезона и публичных лиг в профилях (pointsBySeason, pointsByEvent) полные после пересчёта
+const GROWTH_TOTALS_VERSION = 1;
 let leagueTotalsReadyFlag = false;
 let legacyLeaderboardWarnedAt = 0;
 
@@ -802,14 +810,14 @@ async function leagueTotalsReady() {
   return leagueTotalsReadyFlag;
 }
 
-async function buildLeaderboard(leagueFilter) {
+async function buildLeaderboard(leagueFilter, { bonus = false } = {}) {
   const usersSnapshot = await db.collection('users').get();
   const users = {};
   usersSnapshot.docs.forEach(doc => {
     const data = doc.data();
     users[doc.id] = {
       username: data.username || 'User',
-      points: data.points || 0,
+      points: (data.points || 0) + (bonus ? data.inviteBonus || 0 : 0),
       byLeague: data.pointsByLeague || {},
     };
   });
@@ -856,19 +864,22 @@ async function buildLeaderboard(leagueFilter) {
 app.get('/api/leaderboard', globalLimiter, async (req, res) => {
   try {
     const leagueFilter = req.query.league || 'Overall';
+    // bonus=1 (новое приложение): в общем рейтинге очки включают бонус за приглашённых друзей. Без параметра ответ прежний
+    const withBonus = req.query.bonus === '1' && leagueFilter === 'Overall';
+    const cacheKey = withBonus ? 'Overall+bonus' : leagueFilter;
 
     if (!db) {
       return res.status(500).json({ success: false, error: 'Firebase не инициализирован' });
     }
 
     // Рейтинг читает всю коллекцию пользователей, поэтому результат кешируется на несколько секунд
-    const cached = leaderboardCache.get(leagueFilter);
+    const cached = leaderboardCache.get(cacheKey);
     if (cached && cached.expires > Date.now()) {
       return res.json({ success: true, leaderboard: cached.leaderboard });
     }
 
-    const leaderboard = await buildLeaderboard(leagueFilter);
-    leaderboardCache.set(leagueFilter, { leaderboard, expires: Date.now() + LEADERBOARD_TTL_MS });
+    const leaderboard = await buildLeaderboard(leagueFilter, { bonus: withBonus });
+    leaderboardCache.set(cacheKey, { leaderboard, expires: Date.now() + LEADERBOARD_TTL_MS });
 
     res.json({ success: true, leaderboard });
   } catch (error) {
@@ -895,6 +906,21 @@ registerGroupRoutes(app, {
   findMatch,
   hasStarted: match => hasStarted(match),
   getOverallLeaderboard: overallLeaderboard,
+  log: (level, message) => log(LOG_LEVELS[level] || LOG_LEVELS.ERROR, message),
+});
+
+// ============ РОСТ: ПРИГЛАШЕНИЯ, ПУБЛИЧНЫЕ ЛИГИ, СЕЗОН, ЗНАЧКИ ============
+registerGrowthRoutes(app, {
+  getDb: () => db,
+  requireAuth,
+  limiter: globalLimiter,
+  verifyToken: token => admin.auth().verifyIdToken(token),
+  getAuthUser: async uid => {
+    const user = await admin.auth().getUser(uid);
+    return { emailVerified: user.emailVerified === true, createdMs: Date.parse(user.metadata.creationTime) || 0 };
+  },
+  getLeagues: () => LEAGUES,
+  FieldValue: admin.firestore.FieldValue,
   log: (level, message) => log(LOG_LEVELS[level] || LOG_LEVELS.ERROR, message),
 });
 
@@ -1003,6 +1029,7 @@ async function recalculatePoints({ apply }) {
     db.collection('users').get(),
   ]);
   const results = getResultsFromCSV(getAllCSVMatches());
+  const matchIndex = growthLogic.createMatchIndex(LEAGUES);
 
   const expected = {};
   const predictionFixes = [];
@@ -1037,25 +1064,29 @@ async function recalculatePoints({ apply }) {
     }
 
     if (!processed) continue;
-    const totals = expected[data.userId] || (expected[data.userId] = { points: 0, byLeague: {} });
+    const totals = expected[data.userId] || (expected[data.userId] = { points: 0, byLeague: {}, growth: growthLogic.emptyTotals() });
     totals.points += points;
     if (data.league) totals.byLeague[data.league] = (totals.byLeague[data.league] || 0) + points;
+    growthLogic.addContribution(totals.growth, data, points, matchIndex);
   }
 
   const userFixes = [];
   const knownUsers = new Set();
   for (const doc of usersSnapshot.docs) {
     knownUsers.add(doc.id);
-    const want = expected[doc.id] || { points: 0, byLeague: {} };
+    const want = expected[doc.id] || { points: 0, byLeague: {}, growth: growthLogic.emptyTotals() };
     const data = doc.data();
-    const leaguesMatch = stableJson(data.pointsByLeague || {}) === stableJson(want.byLeague);
+    const leaguesMatch = stableJson(data.pointsByLeague || {}) === stableJson(want.byLeague)
+      && stableJson(data.pointsBySeason || {}) === stableJson(want.growth.bySeason)
+      && stableJson(data.pointsByEvent || {}) === stableJson(growthLogic.recalcFields(want, data).pointsByEvent);
     if ((data.points || 0) !== want.points || !leaguesMatch) {
       userFixes.push({
         id: doc.id,
         ref: doc.ref,
         before: data.points || 0,
         after: want.points,
-        data: { points: want.points, pointsByLeague: want.byLeague }
+        // Бонус за друзей и список событий здесь не трогаются: пересчёт их не стирает и не удваивает (см. recalcFields)
+        data: growthLogic.recalcFields(want, data)
       });
     }
   }
@@ -1081,6 +1112,7 @@ async function recalculatePoints({ apply }) {
   // Отметка, что очки по лигам в профилях полные: с этого момента рейтинг лиги читает только пользователей
   await db.collection('meta').doc('leaderboard').set({
     version: LEAGUE_TOTALS_VERSION,
+    growthVersion: GROWTH_TOTALS_VERSION,
     rebuiltAt: admin.firestore.FieldValue.serverTimestamp()
   });
   leagueTotalsReadyFlag = true;
@@ -1155,6 +1187,7 @@ app.delete('/api/account', globalLimiter, requireAuth, async (req, res) => {
 
     const predictions = await deletePredictionsOf(userId);
     await leaveAllGroups(db, userId);
+    await deleteGrowthData(db, userId);
     await db.collection('users').doc(userId).delete();
 
     try {
